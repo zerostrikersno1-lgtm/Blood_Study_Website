@@ -1,0 +1,6780 @@
+{
+  "title": "Blood Study & Revision Hub",
+  "subtitle": "Learn • Revise • Practise",
+  "sections": [
+    {
+      "title": "Blood: Composition, Characteristics & Functions",
+      "start": 1,
+      "end": 19,
+      "count": 19
+    },
+    {
+      "title": "Haematopoiesis & Growth Factors",
+      "start": 20,
+      "end": 41,
+      "count": 22
+    },
+    {
+      "title": "Blood Cells (RBC, WBC, Platelets)",
+      "start": 42,
+      "end": 65,
+      "count": 24
+    },
+    {
+      "title": "Blood Groups & Transfusion",
+      "start": 66,
+      "end": 91,
+      "count": 26
+    },
+    {
+      "title": "Haemolytic Disease of the Newborn",
+      "start": 92,
+      "end": 105,
+      "count": 14
+    },
+    {
+      "title": "Red Cell Indices",
+      "start": 106,
+      "end": 124,
+      "count": 19
+    },
+    {
+      "title": "Clotting Time, Bleeding Time & PT",
+      "start": 125,
+      "end": 152,
+      "count": 28
+    },
+    {
+      "title": "Anaemia",
+      "start": 153,
+      "end": 190,
+      "count": 38
+    },
+    {
+      "title": "Haemostasis, Coagulation & Fibrinolysis",
+      "start": 191,
+      "end": 246,
+      "count": 56
+    },
+    {
+      "title": "Plasma Proteins",
+      "start": 247,
+      "end": 258,
+      "count": 12
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "What percentage of blood volume is made up of cellular components?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "90 %"
+        },
+        {
+          "letter": "B",
+          "text": "25 %"
+        },
+        {
+          "letter": "C",
+          "text": "45 %"
+        },
+        {
+          "letter": "D",
+          "text": "55 %"
+        }
+      ],
+      "answer": "C. 45 %",
+      "explanation": "Cells (RBCs, WBCs, platelets) make up 45 % of blood volume; plasma makes up the rest.",
+      "correct": "C"
+    },
+    {
+      "number": 2,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "What percentage of blood volume is plasma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "45 %"
+        },
+        {
+          "letter": "B",
+          "text": "8 %"
+        },
+        {
+          "letter": "C",
+          "text": "90 %"
+        },
+        {
+          "letter": "D",
+          "text": "55 %"
+        }
+      ],
+      "answer": "D. 55 %",
+      "explanation": "Plasma is the liquid part of blood and forms 55 % of its volume.",
+      "correct": "D"
+    },
+    {
+      "number": 3,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Approximately what percentage of plasma is water?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "55 %"
+        },
+        {
+          "letter": "B",
+          "text": "90 %"
+        },
+        {
+          "letter": "C",
+          "text": "45 %"
+        },
+        {
+          "letter": "D",
+          "text": "80 %"
+        }
+      ],
+      "answer": "B. 90 %",
+      "explanation": "Plasma is about 90 % water, with 8 % proteins and small amounts of salts, lipids and sugar.",
+      "correct": "B"
+    },
+    {
+      "number": 4,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Plasma proteins make up about what percentage of plasma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "25 %"
+        },
+        {
+          "letter": "B",
+          "text": "0.5 %"
+        },
+        {
+          "letter": "C",
+          "text": "8 %"
+        },
+        {
+          "letter": "D",
+          "text": "1 %"
+        }
+      ],
+      "answer": "C. 8 %",
+      "explanation": "Proteins (albumin, globulins, clotting proteins) are about 8 % of plasma; salts 1 %, lipids 0.5 %, sugar 0.1 %.",
+      "correct": "C"
+    },
+    {
+      "number": 5,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Which of the following is NOT a cellular component of blood?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukocytes"
+        },
+        {
+          "letter": "B",
+          "text": "Albumin"
+        },
+        {
+          "letter": "C",
+          "text": "Erythrocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombocytes"
+        }
+      ],
+      "answer": "B. Albumin",
+      "explanation": "Albumin is a plasma protein dissolved in the fluid, not a cell. The other three are the cell types.",
+      "correct": "B"
+    },
+    {
+      "number": 6,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Blood viscosity is approximately how many times that of water?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 times"
+        },
+        {
+          "letter": "B",
+          "text": "Equal to water"
+        },
+        {
+          "letter": "C",
+          "text": "5 times"
+        },
+        {
+          "letter": "D",
+          "text": "2 times"
+        }
+      ],
+      "answer": "C. 5 times",
+      "explanation": "Blood is about 5 times as viscous as water, which is why it feels thick and sticky.",
+      "correct": "C"
+    },
+    {
+      "number": 7,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Blood makes up approximately what percentage of adult body weight?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 %"
+        },
+        {
+          "letter": "B",
+          "text": "20 %"
+        },
+        {
+          "letter": "C",
+          "text": "15 %"
+        },
+        {
+          "letter": "D",
+          "text": "8 %"
+        }
+      ],
+      "answer": "D. 8 %",
+      "explanation": "Blood is roughly 8 % of adult body weight.",
+      "correct": "D"
+    },
+    {
+      "number": 8,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "The average blood volume of an adult male is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4–5 litres"
+        },
+        {
+          "letter": "B",
+          "text": "5–6 litres"
+        },
+        {
+          "letter": "C",
+          "text": "7–8 litres"
+        },
+        {
+          "letter": "D",
+          "text": "2–3 litres"
+        }
+      ],
+      "answer": "B. 5–6 litres",
+      "explanation": "Adult males average 5–6 L of blood.",
+      "correct": "B"
+    },
+    {
+      "number": 9,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "The average blood volume of an adult female is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2–3 litres"
+        },
+        {
+          "letter": "B",
+          "text": "5–6 litres"
+        },
+        {
+          "letter": "C",
+          "text": "4–5 litres"
+        },
+        {
+          "letter": "D",
+          "text": "7–8 litres"
+        }
+      ],
+      "answer": "C. 4–5 litres",
+      "explanation": "Adult females average 4–5 L, slightly less than males.",
+      "correct": "C"
+    },
+    {
+      "number": 10,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Blood that has just taken up oxygen in the lungs is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dusky red"
+        },
+        {
+          "letter": "B",
+          "text": "Dark brown"
+        },
+        {
+          "letter": "C",
+          "text": "Bluish"
+        },
+        {
+          "letter": "D",
+          "text": "Bright red"
+        }
+      ],
+      "answer": "D. Bright red",
+      "explanation": "Oxygen-rich blood leaving the lungs is bright red; after releasing O₂ in tissues it turns dusky red.",
+      "correct": "D"
+    },
+    {
+      "number": 11,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Plasma has the same ionic composition as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lymph only"
+        },
+        {
+          "letter": "B",
+          "text": "Interstitial fluid"
+        },
+        {
+          "letter": "C",
+          "text": "Intracellular fluid"
+        },
+        {
+          "letter": "D",
+          "text": "Urine"
+        }
+      ],
+      "answer": "B. Interstitial fluid",
+      "explanation": "Plasma and interstitial fluid exchange across capillary walls, so their ionic composition is the same.",
+      "correct": "B"
+    },
+    {
+      "number": 12,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Blood pH is maintained mainly by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haemoglobin and iron"
+        },
+        {
+          "letter": "B",
+          "text": "Platelets and fibrinogen"
+        },
+        {
+          "letter": "C",
+          "text": "Leukocytes and antibodies"
+        },
+        {
+          "letter": "D",
+          "text": "Albumin and bicarbonate"
+        }
+      ],
+      "answer": "D. Albumin and bicarbonate",
+      "explanation": "Blood proteins (albumin) and bicarbonate act as buffers that keep blood pH stable.",
+      "correct": "D"
+    },
+    {
+      "number": 13,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Nitrogenous wastes are carried by blood from body cells to the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Spleen"
+        },
+        {
+          "letter": "B",
+          "text": "Liver"
+        },
+        {
+          "letter": "C",
+          "text": "Kidneys"
+        },
+        {
+          "letter": "D",
+          "text": "Lungs"
+        }
+      ],
+      "answer": "C. Kidneys",
+      "explanation": "Nitrogenous wastes such as urea are carried to the kidneys for excretion.",
+      "correct": "C"
+    },
+    {
+      "number": 14,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Which of the following is a PROTECTIVE function of blood?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transport of oxygen"
+        },
+        {
+          "letter": "B",
+          "text": "Transport of hormones"
+        },
+        {
+          "letter": "C",
+          "text": "Leukocytes, antibodies and complement proteins fight infection"
+        },
+        {
+          "letter": "D",
+          "text": "Maintenance of body pH"
+        }
+      ],
+      "answer": "C. Leukocytes, antibodies and complement proteins fight infection",
+      "explanation": "Leukocytes, antibodies and complement proteins defend against infection – the protective function.",
+      "correct": "C"
+    },
+    {
+      "number": 15,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Which of these is a REGULATORY function of blood?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carrying CO₂ to the lungs"
+        },
+        {
+          "letter": "B",
+          "text": "Producing antibodies"
+        },
+        {
+          "letter": "C",
+          "text": "Sealing vessel damage"
+        },
+        {
+          "letter": "D",
+          "text": "Maintaining body temperature"
+        }
+      ],
+      "answer": "D. Maintaining body temperature",
+      "explanation": "Temperature regulation is a regulatory function. Carrying CO₂ is transport; sealing vessels and antibodies are protection.",
+      "correct": "D"
+    },
+    {
+      "number": 16,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "The adult heart pumps approximately how much blood per day?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7,500 L"
+        },
+        {
+          "letter": "B",
+          "text": "750 L"
+        },
+        {
+          "letter": "C",
+          "text": "2,000 L"
+        },
+        {
+          "letter": "D",
+          "text": "75,000 L"
+        }
+      ],
+      "answer": "A. 7,500 L",
+      "explanation": "The adult heart pumps about 7,500 L of blood every day.",
+      "correct": "A"
+    },
+    {
+      "number": 17,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Which statement about plasma and serum is correct?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Serum lacks clotting factors and fibrinogen; plasma contains them"
+        },
+        {
+          "letter": "B",
+          "text": "Serum contains blood cells; plasma does not"
+        },
+        {
+          "letter": "C",
+          "text": "Plasma lacks fibrinogen; serum contains it"
+        },
+        {
+          "letter": "D",
+          "text": "Both contain clotting factors"
+        }
+      ],
+      "answer": "A. Serum lacks clotting factors and fibrinogen; plasma contains them",
+      "explanation": "Serum is what remains after clotting: it has used up fibrinogen and clotting factors, whereas plasma still contains them.",
+      "correct": "A"
+    },
+    {
+      "number": 18,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "Serum is obtained by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Freezing whole blood"
+        },
+        {
+          "letter": "B",
+          "text": "Allowing blood to clot without anticoagulant, then centrifuging"
+        },
+        {
+          "letter": "C",
+          "text": "Adding heparin and centrifuging"
+        },
+        {
+          "letter": "D",
+          "text": "Filtering blood through paper"
+        }
+      ],
+      "answer": "B. Allowing blood to clot without anticoagulant, then centrifuging",
+      "explanation": "Serum is made by letting blood clot (no anticoagulant) and centrifuging to remove the clot and cells.",
+      "correct": "B"
+    },
+    {
+      "number": 19,
+      "section": "Blood: Composition, Characteristics & Functions",
+      "question": "The liquid portion of blood left after all cells are removed (with anticoagulant) is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Interstitial fluid"
+        },
+        {
+          "letter": "B",
+          "text": "Plasma"
+        },
+        {
+          "letter": "C",
+          "text": "Lymph"
+        },
+        {
+          "letter": "D",
+          "text": "Serum"
+        }
+      ],
+      "answer": "B. Plasma",
+      "explanation": "Plasma is the liquid left after cells are removed from anticoagulated blood; it still contains clotting factors.",
+      "correct": "B"
+    },
+    {
+      "number": 20,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Haematopoiesis occurs mainly in the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kidney"
+        },
+        {
+          "letter": "B",
+          "text": "Yellow bone marrow"
+        },
+        {
+          "letter": "C",
+          "text": "Spleen"
+        },
+        {
+          "letter": "D",
+          "text": "Red bone marrow"
+        }
+      ],
+      "answer": "D. Red bone marrow",
+      "explanation": "Haematopoiesis takes place in red bone marrow, mainly of the axial skeleton and heads of femur and humerus.",
+      "correct": "D"
+    },
+    {
+      "number": 21,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "The stem cell that is the mitotic precursor of blood cells is the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haemocytoblast"
+        },
+        {
+          "letter": "B",
+          "text": "Macrophage"
+        },
+        {
+          "letter": "C",
+          "text": "Megakaryocyte"
+        },
+        {
+          "letter": "D",
+          "text": "Fibroblast"
+        }
+      ],
+      "answer": "A. Haemocytoblast",
+      "explanation": "The haemocytoblast is the stem cell that divides and differentiates into all blood cell types.",
+      "correct": "A"
+    },
+    {
+      "number": 22,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Extramedullary haemopoiesis occurs in the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heart"
+        },
+        {
+          "letter": "B",
+          "text": "Liver"
+        },
+        {
+          "letter": "C",
+          "text": "Lung"
+        },
+        {
+          "letter": "D",
+          "text": "Pancreas"
+        }
+      ],
+      "answer": "B. Liver",
+      "explanation": "When demand for blood is excessive, haemopoiesis can occur outside the marrow, in the liver.",
+      "correct": "B"
+    },
+    {
+      "number": 23,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Extramedullary haemopoiesis may occur in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron overload"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Normal adults"
+        },
+        {
+          "letter": "D",
+          "text": "Severe haemolytic anaemia and haemorrhage"
+        }
+      ],
+      "answer": "D. Severe haemolytic anaemia and haemorrhage",
+      "explanation": "Extramedullary haemopoiesis is triggered by extreme demand, e.g. severe haemolytic anaemia or haemorrhage.",
+      "correct": "D"
+    },
+    {
+      "number": 24,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Erythropoiesis refers to formation of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets"
+        },
+        {
+          "letter": "B",
+          "text": "Red blood cells"
+        },
+        {
+          "letter": "C",
+          "text": "Plasma proteins"
+        },
+        {
+          "letter": "D",
+          "text": "White blood cells"
+        }
+      ],
+      "answer": "B. Red blood cells",
+      "explanation": "Erythropoiesis is the formation and maturation of red blood cells (erythrocytes).",
+      "correct": "B"
+    },
+    {
+      "number": 25,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Thrombopoiesis refers to production of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "B",
+          "text": "Platelets"
+        },
+        {
+          "letter": "C",
+          "text": "Red blood cells"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinogen"
+        }
+      ],
+      "answer": "B. Platelets",
+      "explanation": "Thrombopoiesis is the production of platelets.",
+      "correct": "B"
+    },
+    {
+      "number": 26,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Lymphocytes arise from the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proerythroblast"
+        },
+        {
+          "letter": "B",
+          "text": "Common myeloid progenitor"
+        },
+        {
+          "letter": "C",
+          "text": "Megakaryocyte"
+        },
+        {
+          "letter": "D",
+          "text": "Common lymphoid progenitor"
+        }
+      ],
+      "answer": "D. Common lymphoid progenitor",
+      "explanation": "The common lymphoid progenitor gives rise to lymphocytes; the myeloid line gives the other cells.",
+      "correct": "D"
+    },
+    {
+      "number": 27,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Which cells arise from the common myeloid progenitor?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets, granulocytes and monocytes"
+        },
+        {
+          "letter": "B",
+          "text": "B cells only"
+        },
+        {
+          "letter": "C",
+          "text": "Plasma cells only"
+        },
+        {
+          "letter": "D",
+          "text": "T cells only"
+        }
+      ],
+      "answer": "A. Platelets, granulocytes and monocytes",
+      "explanation": "The common myeloid progenitor gives platelets, granulocytes, monocytes (and RBCs).",
+      "correct": "A"
+    },
+    {
+      "number": 28,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Erythropoietin (EPO) is produced mainly by the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Kidney"
+        },
+        {
+          "letter": "B",
+          "text": "Liver"
+        },
+        {
+          "letter": "C",
+          "text": "Spleen"
+        },
+        {
+          "letter": "D",
+          "text": "Bone marrow only"
+        }
+      ],
+      "answer": "A. Kidney",
+      "explanation": "The kidney senses oxygen levels and produces erythropoietin.",
+      "correct": "A"
+    },
+    {
+      "number": 29,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Thrombopoietin triggers development of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutrophils"
+        },
+        {
+          "letter": "B",
+          "text": "Red cells"
+        },
+        {
+          "letter": "C",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Platelets"
+        }
+      ],
+      "answer": "D. Platelets",
+      "explanation": "Thrombopoietin (from liver/kidney) stimulates platelet development.",
+      "correct": "D"
+    },
+    {
+      "number": 30,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Cytokines that act as haemopoietic growth factors include:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Albumin and globulins"
+        },
+        {
+          "letter": "B",
+          "text": "Colony-stimulating factors and interleukins"
+        },
+        {
+          "letter": "C",
+          "text": "Heparin and warfarin"
+        },
+        {
+          "letter": "D",
+          "text": "Plasmin and plasminogen"
+        }
+      ],
+      "answer": "B. Colony-stimulating factors and interleukins",
+      "explanation": "Cytokines are glycoproteins that include colony-stimulating factors (CSFs) and interleukins.",
+      "correct": "B"
+    },
+    {
+      "number": 31,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "The stimulus for increased erythropoietin production is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperglycaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Hyperoxia"
+        },
+        {
+          "letter": "C",
+          "text": "Hypercalcaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Hypoxia"
+        }
+      ],
+      "answer": "D. Hypoxia",
+      "explanation": "The kidney detects low O₂ (hypoxia), which stimulates erythropoietin release.",
+      "correct": "D"
+    },
+    {
+      "number": 32,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Which hormone SUPPRESSES erythropoietin production?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oestrogen"
+        },
+        {
+          "letter": "B",
+          "text": "Thyroid hormone"
+        },
+        {
+          "letter": "C",
+          "text": "Androgens"
+        },
+        {
+          "letter": "D",
+          "text": "TSH"
+        }
+      ],
+      "answer": "A. Oestrogen",
+      "explanation": "Oestrogens suppress erythropoietin production, whereas androgens, thyroid hormones and steroids stimulate it.",
+      "correct": "A"
+    },
+    {
+      "number": 33,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Which of these STIMULATES erythropoietin production?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Insulin"
+        },
+        {
+          "letter": "B",
+          "text": "Oestrogens"
+        },
+        {
+          "letter": "C",
+          "text": "Androgens"
+        },
+        {
+          "letter": "D",
+          "text": "Heparin"
+        }
+      ],
+      "answer": "C. Androgens",
+      "explanation": "Androgens stimulate erythropoietin (as do thyroid hormone, TSH and adrenal steroids).",
+      "correct": "C"
+    },
+    {
+      "number": 34,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "EPO is banned in sports because it:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increases muscle protein"
+        },
+        {
+          "letter": "B",
+          "text": "Increases platelets"
+        },
+        {
+          "letter": "C",
+          "text": "Increases RBC count and oxygen delivery"
+        },
+        {
+          "letter": "D",
+          "text": "Reduces fatigue by lowering heart rate"
+        }
+      ],
+      "answer": "C. Increases RBC count and oxygen delivery",
+      "explanation": "EPO raises RBC count, improving oxygen delivery – an unfair advantage, hence banned in sport.",
+      "correct": "C"
+    },
+    {
+      "number": 35,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "EPO is used medically to treat:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Haemophilia"
+        },
+        {
+          "letter": "C",
+          "text": "Anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombosis"
+        }
+      ],
+      "answer": "C. Anaemia",
+      "explanation": "EPO is used clinically to treat anaemia by boosting RBC production.",
+      "correct": "C"
+    },
+    {
+      "number": 36,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Cytopenia means:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "High blood cell numbers"
+        },
+        {
+          "letter": "B",
+          "text": "Cell division"
+        },
+        {
+          "letter": "C",
+          "text": "Low blood cell numbers"
+        },
+        {
+          "letter": "D",
+          "text": "Abnormal cell shape"
+        }
+      ],
+      "answer": "C. Low blood cell numbers",
+      "explanation": "Cytopenia means a reduced number of blood cells.",
+      "correct": "C"
+    },
+    {
+      "number": 37,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "A reduction in white blood cells is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukopenia"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Leukocytosis"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombocytosis"
+        }
+      ],
+      "answer": "A. Leukopenia",
+      "explanation": "Leukopenia = low WBC count; leukocytosis = high WBC count.",
+      "correct": "A"
+    },
+    {
+      "number": 38,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "An elevated platelet count is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukopenia"
+        },
+        {
+          "letter": "B",
+          "text": "Thrombocytopenia"
+        },
+        {
+          "letter": "C",
+          "text": "Neutropenia"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombocytosis"
+        }
+      ],
+      "answer": "D. Thrombocytosis",
+      "explanation": "Thrombocytosis is raised platelets; thrombocytopenia is lowered platelets.",
+      "correct": "D"
+    },
+    {
+      "number": 39,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "An increased level of circulating RBCs is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Erythropenia"
+        },
+        {
+          "letter": "C",
+          "text": "Leukocytosis"
+        },
+        {
+          "letter": "D",
+          "text": "Cytopenia"
+        }
+      ],
+      "answer": "A. Polycythaemia",
+      "explanation": "Polycythaemia is an increase in circulating RBCs; erythropenia is a decrease.",
+      "correct": "A"
+    },
+    {
+      "number": 40,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Low neutrophil count is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutropenia"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Thrombocytosis"
+        },
+        {
+          "letter": "D",
+          "text": "Leukocytosis"
+        }
+      ],
+      "answer": "A. Neutropenia",
+      "explanation": "Neutropenia is a reduction in neutrophils.",
+      "correct": "A"
+    },
+    {
+      "number": 41,
+      "section": "Haematopoiesis & Growth Factors",
+      "question": "Which is a cause of defective haematopoiesis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bone marrow failure"
+        },
+        {
+          "letter": "B",
+          "text": "Adequate sleep"
+        },
+        {
+          "letter": "C",
+          "text": "High dietary iron"
+        },
+        {
+          "letter": "D",
+          "text": "Normal immune response"
+        }
+      ],
+      "answer": "A. Bone marrow failure",
+      "explanation": "Bone marrow failure reduces cell production and is a classic cause of defective haematopoiesis.",
+      "correct": "A"
+    },
+    {
+      "number": 42,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Normal RBC count is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–2 million per µL"
+        },
+        {
+          "letter": "B",
+          "text": "150,000–400,000 per µL"
+        },
+        {
+          "letter": "C",
+          "text": "4–6 million per µL"
+        },
+        {
+          "letter": "D",
+          "text": "4,500–11,000 per µL"
+        }
+      ],
+      "answer": "C. 4–6 million per µL",
+      "explanation": "Normal RBC count is 4–6 million per µL – the most abundant blood cell.",
+      "correct": "C"
+    },
+    {
+      "number": 43,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Normal WBC count is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "50,000 per µL"
+        },
+        {
+          "letter": "B",
+          "text": "150,000–400,000 per µL"
+        },
+        {
+          "letter": "C",
+          "text": "4,500–11,000 per µL"
+        },
+        {
+          "letter": "D",
+          "text": "4–6 million per µL"
+        }
+      ],
+      "answer": "C. 4,500–11,000 per µL",
+      "explanation": "WBC count is 4,500–11,000 per µL – the lowest numbers of any blood cell.",
+      "correct": "C"
+    },
+    {
+      "number": 44,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Normal platelet count is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4,500–11,000 per µL"
+        },
+        {
+          "letter": "B",
+          "text": "15,000 per µL"
+        },
+        {
+          "letter": "C",
+          "text": "150,000–400,000 per µL"
+        },
+        {
+          "letter": "D",
+          "text": "4–6 million per µL"
+        }
+      ],
+      "answer": "C. 150,000–400,000 per µL",
+      "explanation": "Platelets number 150,000–400,000 per µL.",
+      "correct": "C"
+    },
+    {
+      "number": 45,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The lifespan of an RBC is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "120 days"
+        },
+        {
+          "letter": "B",
+          "text": "24 hours"
+        },
+        {
+          "letter": "C",
+          "text": "1 year"
+        },
+        {
+          "letter": "D",
+          "text": "8–12 days"
+        }
+      ],
+      "answer": "A. 120 days",
+      "explanation": "RBCs live about 120 days before removal.",
+      "correct": "A"
+    },
+    {
+      "number": 46,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The lifespan of a platelet is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "24 hours"
+        },
+        {
+          "letter": "B",
+          "text": "120 days"
+        },
+        {
+          "letter": "C",
+          "text": "6 months"
+        },
+        {
+          "letter": "D",
+          "text": "8–12 days"
+        }
+      ],
+      "answer": "D. 8–12 days",
+      "explanation": "Platelets live only about 8–12 days.",
+      "correct": "D"
+    },
+    {
+      "number": 47,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The diameter of an RBC is about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6–8 µm"
+        },
+        {
+          "letter": "B",
+          "text": "1–4 µm"
+        },
+        {
+          "letter": "C",
+          "text": "20–40 µm"
+        },
+        {
+          "letter": "D",
+          "text": "8–20 µm"
+        }
+      ],
+      "answer": "A. 6–8 µm",
+      "explanation": "RBC diameter is 6–8 µm.",
+      "correct": "A"
+    },
+    {
+      "number": 48,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The smallest blood cells are the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutrophils"
+        },
+        {
+          "letter": "B",
+          "text": "Platelets"
+        },
+        {
+          "letter": "C",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "D",
+          "text": "RBCs"
+        }
+      ],
+      "answer": "B. Platelets",
+      "explanation": "Platelets are cell fragments of 1–4 µm – the smallest blood elements.",
+      "correct": "B"
+    },
+    {
+      "number": 49,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The largest blood cells are the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "White blood cells"
+        },
+        {
+          "letter": "B",
+          "text": "Red blood cells"
+        },
+        {
+          "letter": "C",
+          "text": "Platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Erythrocytes"
+        }
+      ],
+      "answer": "A. White blood cells",
+      "explanation": "WBCs (8–20 µm) are the largest blood cells.",
+      "correct": "A"
+    },
+    {
+      "number": 50,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Mature RBCs:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Have no nucleus"
+        },
+        {
+          "letter": "B",
+          "text": "Have multiple nuclei"
+        },
+        {
+          "letter": "C",
+          "text": "Have a single nucleus"
+        },
+        {
+          "letter": "D",
+          "text": "Contain DNA"
+        }
+      ],
+      "answer": "A. Have no nucleus",
+      "explanation": "Mature RBCs extrude their nucleus, leaving more room for haemoglobin.",
+      "correct": "A"
+    },
+    {
+      "number": 51,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The biconcave shape of RBCs:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increases viscosity"
+        },
+        {
+          "letter": "B",
+          "text": "Allows them to make antibodies"
+        },
+        {
+          "letter": "C",
+          "text": "Helps them divide"
+        },
+        {
+          "letter": "D",
+          "text": "Increases surface area for gas exchange"
+        }
+      ],
+      "answer": "D. Increases surface area for gas exchange",
+      "explanation": "The biconcave disc shape gives a large surface area for efficient gas exchange.",
+      "correct": "D"
+    },
+    {
+      "number": 52,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Platelets are formed from fragments of the cytoplasm of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "B",
+          "text": "Monocytes"
+        },
+        {
+          "letter": "C",
+          "text": "Erythroblasts"
+        },
+        {
+          "letter": "D",
+          "text": "Megakaryocytes"
+        }
+      ],
+      "answer": "D. Megakaryocytes",
+      "explanation": "Platelets are fragments budded off the cytoplasm of megakaryocytes in the marrow.",
+      "correct": "D"
+    },
+    {
+      "number": 53,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Platelets measure approximately:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8–20 µm"
+        },
+        {
+          "letter": "B",
+          "text": "1–4 µm"
+        },
+        {
+          "letter": "C",
+          "text": "20–30 µm"
+        },
+        {
+          "letter": "D",
+          "text": "6–8 µm"
+        }
+      ],
+      "answer": "B. 1–4 µm",
+      "explanation": "Platelets measure 1–4 µm across.",
+      "correct": "B"
+    },
+    {
+      "number": 54,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "How many types of WBC are there?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Four"
+        },
+        {
+          "letter": "B",
+          "text": "Six"
+        },
+        {
+          "letter": "C",
+          "text": "Three"
+        },
+        {
+          "letter": "D",
+          "text": "Five"
+        }
+      ],
+      "answer": "D. Five",
+      "explanation": "The five WBC types are neutrophils, eosinophils, basophils, lymphocytes and monocytes.",
+      "correct": "D"
+    },
+    {
+      "number": 55,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Which is NOT a type of WBC?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "letter": "B",
+          "text": "Basophil"
+        },
+        {
+          "letter": "C",
+          "text": "Monocyte"
+        },
+        {
+          "letter": "D",
+          "text": "Erythrocyte"
+        }
+      ],
+      "answer": "D. Erythrocyte",
+      "explanation": "Erythrocyte is another name for an RBC, not a WBC.",
+      "correct": "D"
+    },
+    {
+      "number": 56,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The first responders to infection are:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Basophils"
+        },
+        {
+          "letter": "B",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "C",
+          "text": "Eosinophils"
+        },
+        {
+          "letter": "D",
+          "text": "Neutrophils"
+        }
+      ],
+      "answer": "D. Neutrophils",
+      "explanation": "Neutrophils arrive first at sites of infection and engulf bacteria.",
+      "correct": "D"
+    },
+    {
+      "number": 57,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Which cells produce antibodies?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Monocytes"
+        },
+        {
+          "letter": "B",
+          "text": "Neutrophils"
+        },
+        {
+          "letter": "C",
+          "text": "Platelets"
+        },
+        {
+          "letter": "D",
+          "text": "B lymphocytes"
+        }
+      ],
+      "answer": "D. B lymphocytes",
+      "explanation": "B lymphocytes mature into plasma cells that secrete antibodies.",
+      "correct": "D"
+    },
+    {
+      "number": 58,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Monocytes become:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Macrophages"
+        },
+        {
+          "letter": "B",
+          "text": "Basophils"
+        },
+        {
+          "letter": "C",
+          "text": "Megakaryocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Plasma cells"
+        }
+      ],
+      "answer": "A. Macrophages",
+      "explanation": "Monocytes leave the blood, become macrophages and digest pathogens.",
+      "correct": "A"
+    },
+    {
+      "number": 59,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Allergic responses and parasitic infections mainly involve:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Eosinophils and basophils"
+        },
+        {
+          "letter": "B",
+          "text": "Neutrophils and monocytes"
+        },
+        {
+          "letter": "C",
+          "text": "Erythrocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Platelets"
+        }
+      ],
+      "answer": "A. Eosinophils and basophils",
+      "explanation": "Eosinophils and basophils mediate allergic reactions and fight parasites.",
+      "correct": "A"
+    },
+    {
+      "number": 60,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Which WBC releases heparin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutrophil"
+        },
+        {
+          "letter": "B",
+          "text": "Eosinophil"
+        },
+        {
+          "letter": "C",
+          "text": "Basophil"
+        },
+        {
+          "letter": "D",
+          "text": "Monocyte"
+        }
+      ],
+      "answer": "C. Basophil",
+      "explanation": "Basophils release heparin, a short-acting anticoagulant.",
+      "correct": "C"
+    },
+    {
+      "number": 61,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Haemoglobin carries:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oxygen from lungs to tissues"
+        },
+        {
+          "letter": "B",
+          "text": "Antibodies"
+        },
+        {
+          "letter": "C",
+          "text": "Platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Clotting factors"
+        }
+      ],
+      "answer": "A. Oxygen from lungs to tissues",
+      "explanation": "Haemoglobin binds O₂ in the lungs and delivers it to tissues; it also helps carry CO₂ back.",
+      "correct": "A"
+    },
+    {
+      "number": 62,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "The lifespan of WBCs ranges from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "120 days"
+        },
+        {
+          "letter": "B",
+          "text": "24 hours to several years"
+        },
+        {
+          "letter": "C",
+          "text": "8 to 12 days"
+        },
+        {
+          "letter": "D",
+          "text": "1 to 2 weeks only"
+        }
+      ],
+      "answer": "B. 24 hours to several years",
+      "explanation": "WBC survival varies by type, from about 24 hours to several years.",
+      "correct": "B"
+    },
+    {
+      "number": 63,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "A reduced level of circulating RBCs is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukocytosis"
+        },
+        {
+          "letter": "B",
+          "text": "Thrombocytosis"
+        },
+        {
+          "letter": "C",
+          "text": "Erythropenia"
+        },
+        {
+          "letter": "D",
+          "text": "Polycythaemia"
+        }
+      ],
+      "answer": "C. Erythropenia",
+      "explanation": "Erythropenia means a decrease in circulating RBCs.",
+      "correct": "C"
+    },
+    {
+      "number": 64,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Platelets stain:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Colourless"
+        },
+        {
+          "letter": "B",
+          "text": "Bluish with reddish/purple granules"
+        },
+        {
+          "letter": "C",
+          "text": "Pink"
+        },
+        {
+          "letter": "D",
+          "text": "Green"
+        }
+      ],
+      "answer": "B. Bluish with reddish/purple granules",
+      "explanation": "Platelets stain bluish with reddish-purple granules.",
+      "correct": "B"
+    },
+    {
+      "number": 65,
+      "section": "Blood Cells (RBC, WBC, Platelets)",
+      "question": "Which is a function of platelets?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Produce antibodies"
+        },
+        {
+          "letter": "B",
+          "text": "Carry oxygen"
+        },
+        {
+          "letter": "C",
+          "text": "Digest pathogens"
+        },
+        {
+          "letter": "D",
+          "text": "Seal wounds and prevent blood loss"
+        }
+      ],
+      "answer": "D. Seal wounds and prevent blood loss",
+      "explanation": "Platelets plug and seal wounds, helping prevent blood loss and repair vessels.",
+      "correct": "D"
+    },
+    {
+      "number": 66,
+      "section": "Blood Groups & Transfusion",
+      "question": "The ABO blood group system was first identified by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "William Harvey"
+        },
+        {
+          "letter": "B",
+          "text": "Karl Landsteiner"
+        },
+        {
+          "letter": "C",
+          "text": "Alexander Fleming"
+        },
+        {
+          "letter": "D",
+          "text": "Louis Pasteur"
+        }
+      ],
+      "answer": "B. Karl Landsteiner",
+      "explanation": "Karl Landsteiner, an Austrian immunologist, described the ABO groups.",
+      "correct": "B"
+    },
+    {
+      "number": 67,
+      "section": "Blood Groups & Transfusion",
+      "question": "The ABO system was discovered in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1801"
+        },
+        {
+          "letter": "B",
+          "text": "1901"
+        },
+        {
+          "letter": "C",
+          "text": "1920"
+        },
+        {
+          "letter": "D",
+          "text": "1950"
+        }
+      ],
+      "answer": "B. 1901",
+      "explanation": "Landsteiner identified the ABO system in 1901.",
+      "correct": "B"
+    },
+    {
+      "number": 68,
+      "section": "Blood Groups & Transfusion",
+      "question": "ABO grouping is based on antigens located on the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Surface of RBCs"
+        },
+        {
+          "letter": "B",
+          "text": "Surface of WBCs"
+        },
+        {
+          "letter": "C",
+          "text": "Plasma proteins"
+        },
+        {
+          "letter": "D",
+          "text": "Platelet membrane"
+        }
+      ],
+      "answer": "A. Surface of RBCs",
+      "explanation": "ABO type depends on antigens A and B on the surface of red cells.",
+      "correct": "A"
+    },
+    {
+      "number": 69,
+      "section": "Blood Groups & Transfusion",
+      "question": "A person with blood group A has which antibody in plasma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both anti-A and anti-B"
+        },
+        {
+          "letter": "B",
+          "text": "Anti-B"
+        },
+        {
+          "letter": "C",
+          "text": "None"
+        },
+        {
+          "letter": "D",
+          "text": "Anti-A"
+        }
+      ],
+      "answer": "B. Anti-B",
+      "explanation": "Group A has A antigen on RBCs and anti-B antibodies in plasma.",
+      "correct": "B"
+    },
+    {
+      "number": 70,
+      "section": "Blood Groups & Transfusion",
+      "question": "A person with blood group B has which antigen on RBCs?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A"
+        },
+        {
+          "letter": "B",
+          "text": "B"
+        },
+        {
+          "letter": "C",
+          "text": "None"
+        },
+        {
+          "letter": "D",
+          "text": "A and B"
+        }
+      ],
+      "answer": "B. B",
+      "explanation": "Group B RBCs carry the B antigen (plasma has anti-A).",
+      "correct": "B"
+    },
+    {
+      "number": 71,
+      "section": "Blood Groups & Transfusion",
+      "question": "Group AB blood has which plasma antibodies?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Anti-B"
+        },
+        {
+          "letter": "B",
+          "text": "Anti-A and anti-B"
+        },
+        {
+          "letter": "C",
+          "text": "None"
+        },
+        {
+          "letter": "D",
+          "text": "Anti-A"
+        }
+      ],
+      "answer": "C. None",
+      "explanation": "AB has both antigens, so it makes neither anti-A nor anti-B.",
+      "correct": "C"
+    },
+    {
+      "number": 72,
+      "section": "Blood Groups & Transfusion",
+      "question": "Group O blood has which plasma antibodies?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Anti-A only"
+        },
+        {
+          "letter": "B",
+          "text": "Anti-B only"
+        },
+        {
+          "letter": "C",
+          "text": "Anti-A and anti-B"
+        },
+        {
+          "letter": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "C. Anti-A and anti-B",
+      "explanation": "Group O has no antigens but makes both anti-A and anti-B.",
+      "correct": "C"
+    },
+    {
+      "number": 73,
+      "section": "Blood Groups & Transfusion",
+      "question": "Group O RBCs display:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A antigen"
+        },
+        {
+          "letter": "B",
+          "text": "No A or B antigens"
+        },
+        {
+          "letter": "C",
+          "text": "Both A and B antigens"
+        },
+        {
+          "letter": "D",
+          "text": "B antigen"
+        }
+      ],
+      "answer": "B. No A or B antigens",
+      "explanation": "Type O red cells display neither A nor B antigens.",
+      "correct": "B"
+    },
+    {
+      "number": 74,
+      "section": "Blood Groups & Transfusion",
+      "question": "The universal donor is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A negative"
+        },
+        {
+          "letter": "B",
+          "text": "O positive"
+        },
+        {
+          "letter": "C",
+          "text": "AB positive"
+        },
+        {
+          "letter": "D",
+          "text": "O negative"
+        }
+      ],
+      "answer": "D. O negative",
+      "explanation": "O negative RBCs lack A, B and Rh antigens, so they rarely trigger a reaction.",
+      "correct": "D"
+    },
+    {
+      "number": 75,
+      "section": "Blood Groups & Transfusion",
+      "question": "The universal recipient is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "B negative"
+        },
+        {
+          "letter": "B",
+          "text": "O negative"
+        },
+        {
+          "letter": "C",
+          "text": "AB positive"
+        },
+        {
+          "letter": "D",
+          "text": "O positive"
+        }
+      ],
+      "answer": "C. AB positive",
+      "explanation": "AB+ has A, B and Rh antigens and no antibodies against them, so it can receive any type.",
+      "correct": "C"
+    },
+    {
+      "number": 76,
+      "section": "Blood Groups & Transfusion",
+      "question": "Why is AB+ the universal recipient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Has both A and B antigens and makes no anti-A or anti-B"
+        },
+        {
+          "letter": "B",
+          "text": "Has anti-A and anti-B"
+        },
+        {
+          "letter": "C",
+          "text": "Lacks the Rh factor"
+        },
+        {
+          "letter": "D",
+          "text": "Has no antigens"
+        }
+      ],
+      "answer": "A. Has both A and B antigens and makes no anti-A or anti-B",
+      "explanation": "Because AB+ patients carry both antigens, their plasma has no anti-A or anti-B to attack donor cells.",
+      "correct": "A"
+    },
+    {
+      "number": 77,
+      "section": "Blood Groups & Transfusion",
+      "question": "A group A patient can safely receive RBCs from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Groups A and B"
+        },
+        {
+          "letter": "B",
+          "text": "Group AB only"
+        },
+        {
+          "letter": "C",
+          "text": "Groups A and O"
+        },
+        {
+          "letter": "D",
+          "text": "Group B only"
+        }
+      ],
+      "answer": "C. Groups A and O",
+      "explanation": "Group A plasma has anti-B, so it can accept A or O red cells but not B or AB.",
+      "correct": "C"
+    },
+    {
+      "number": 78,
+      "section": "Blood Groups & Transfusion",
+      "question": "A group B patient can safely receive RBCs from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Group A only"
+        },
+        {
+          "letter": "B",
+          "text": "Groups A and B"
+        },
+        {
+          "letter": "C",
+          "text": "Group AB"
+        },
+        {
+          "letter": "D",
+          "text": "Groups B and O"
+        }
+      ],
+      "answer": "D. Groups B and O",
+      "explanation": "Group B plasma has anti-A, so it can accept B or O red cells.",
+      "correct": "D"
+    },
+    {
+      "number": 79,
+      "section": "Blood Groups & Transfusion",
+      "question": "A group O patient can receive RBCs from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Group AB"
+        },
+        {
+          "letter": "B",
+          "text": "Group O only"
+        },
+        {
+          "letter": "C",
+          "text": "All groups"
+        },
+        {
+          "letter": "D",
+          "text": "Groups A and B"
+        }
+      ],
+      "answer": "B. Group O only",
+      "explanation": "Group O plasma has both anti-A and anti-B, so only O red cells are safe.",
+      "correct": "B"
+    },
+    {
+      "number": 80,
+      "section": "Blood Groups & Transfusion",
+      "question": "Clumping of RBCs caused by antigen–antibody reaction is called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haemolysis"
+        },
+        {
+          "letter": "B",
+          "text": "Agglutination"
+        },
+        {
+          "letter": "C",
+          "text": "Coagulation"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinolysis"
+        }
+      ],
+      "answer": "B. Agglutination",
+      "explanation": "Antigen–antibody reaction causes RBCs to clump together: agglutination.",
+      "correct": "B"
+    },
+    {
+      "number": 81,
+      "section": "Blood Groups & Transfusion",
+      "question": "Agglutinated RBCs are dangerous because they:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block small vessels and deprive tissues of oxygen"
+        },
+        {
+          "letter": "B",
+          "text": "Increase platelet count"
+        },
+        {
+          "letter": "C",
+          "text": "Raise blood pH"
+        },
+        {
+          "letter": "D",
+          "text": "Increase plasma volume"
+        }
+      ],
+      "answer": "A. Block small vessels and deprive tissues of oxygen",
+      "explanation": "Clumped cells obstruct small vessels, depriving tissues of O₂ and nutrients.",
+      "correct": "A"
+    },
+    {
+      "number": 82,
+      "section": "Blood Groups & Transfusion",
+      "question": "The two most important blood group systems are:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ABO and MNS"
+        },
+        {
+          "letter": "B",
+          "text": "Duffy and Lewis"
+        },
+        {
+          "letter": "C",
+          "text": "Rhesus and Kell"
+        },
+        {
+          "letter": "D",
+          "text": "ABO and Rhesus"
+        }
+      ],
+      "answer": "D. ABO and Rhesus",
+      "explanation": "ABO and Rhesus are the most important RBC surface antigen systems for transfusion.",
+      "correct": "D"
+    },
+    {
+      "number": 83,
+      "section": "Blood Groups & Transfusion",
+      "question": "Rh+ means that the RBCs:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lack the Rh antigen"
+        },
+        {
+          "letter": "B",
+          "text": "Carry the Rh antigen"
+        },
+        {
+          "letter": "C",
+          "text": "Carry anti-Rh antibodies"
+        },
+        {
+          "letter": "D",
+          "text": "Carry no antigens"
+        }
+      ],
+      "answer": "B. Carry the Rh antigen",
+      "explanation": "Rh+ people have the Rh antigen on their RBCs; Rh– people lack it.",
+      "correct": "B"
+    },
+    {
+      "number": 84,
+      "section": "Blood Groups & Transfusion",
+      "question": "Blood for transfusion is given through:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A subcutaneous injection"
+        },
+        {
+          "letter": "B",
+          "text": "An intramuscular injection"
+        },
+        {
+          "letter": "C",
+          "text": "An intravenous line"
+        },
+        {
+          "letter": "D",
+          "text": "Oral route"
+        }
+      ],
+      "answer": "C. An intravenous line",
+      "explanation": "Transfusion is given through an intravenous (IV) line.",
+      "correct": "C"
+    },
+    {
+      "number": 85,
+      "section": "Blood Groups & Transfusion",
+      "question": "Which is a type of blood transfusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Only RBCs"
+        },
+        {
+          "letter": "B",
+          "text": "Only whole blood"
+        },
+        {
+          "letter": "C",
+          "text": "Whole blood, RBCs, platelets or plasma"
+        },
+        {
+          "letter": "D",
+          "text": "Only plasma"
+        }
+      ],
+      "answer": "C. Whole blood, RBCs, platelets or plasma",
+      "explanation": "Whole blood, red cells, platelets or plasma may be transfused depending on need.",
+      "correct": "C"
+    },
+    {
+      "number": 86,
+      "section": "Blood Groups & Transfusion",
+      "question": "Which is an IMMEDIATE risk of a MISMATCHED transfusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "HIV transmission"
+        },
+        {
+          "letter": "B",
+          "text": "Haemolytic shock"
+        },
+        {
+          "letter": "C",
+          "text": "Jaundice"
+        },
+        {
+          "letter": "D",
+          "text": "Hepatitis B"
+        }
+      ],
+      "answer": "B. Haemolytic shock",
+      "explanation": "Mismatched blood causes immediate haemolytic shock (and renal failure).",
+      "correct": "B"
+    },
+    {
+      "number": 87,
+      "section": "Blood Groups & Transfusion",
+      "question": "A DELAYED risk of mismatched transfusion is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperkalaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Renal failure"
+        },
+        {
+          "letter": "C",
+          "text": "Jaundice"
+        },
+        {
+          "letter": "D",
+          "text": "Haemolytic shock"
+        }
+      ],
+      "answer": "C. Jaundice",
+      "explanation": "Mismatched transfusion can cause delayed jaundice from haemolysis.",
+      "correct": "C"
+    },
+    {
+      "number": 88,
+      "section": "Blood Groups & Transfusion",
+      "question": "Which is an immediate risk of a MATCHED transfusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hepatitis C"
+        },
+        {
+          "letter": "B",
+          "text": "Jaundice"
+        },
+        {
+          "letter": "C",
+          "text": "Haemolytic shock"
+        },
+        {
+          "letter": "D",
+          "text": "Circulatory overload"
+        }
+      ],
+      "answer": "D. Circulatory overload",
+      "explanation": "Even matched blood can cause circulatory overload immediately.",
+      "correct": "D"
+    },
+    {
+      "number": 89,
+      "section": "Blood Groups & Transfusion",
+      "question": "Which electrolyte disturbance can follow a matched transfusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperkalaemia and hypocalcaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Hypomagnesaemia only"
+        },
+        {
+          "letter": "C",
+          "text": "Hypernatraemia only"
+        },
+        {
+          "letter": "D",
+          "text": "Hypokalaemia and hypercalcaemia"
+        }
+      ],
+      "answer": "A. Hyperkalaemia and hypocalcaemia",
+      "explanation": "Stored blood can cause hyperkalaemia and hypocalcaemia as immediate effects.",
+      "correct": "A"
+    },
+    {
+      "number": 90,
+      "section": "Blood Groups & Transfusion",
+      "question": "A delayed risk of matched transfusion is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haemolytic shock"
+        },
+        {
+          "letter": "B",
+          "text": "Hypocalcaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Transmission of HIV or hepatitis B/C"
+        },
+        {
+          "letter": "D",
+          "text": "Circulatory overload"
+        }
+      ],
+      "answer": "C. Transmission of HIV or hepatitis B/C",
+      "explanation": "Infections such as HIV and hepatitis B/C may be transmitted later, even with matched blood.",
+      "correct": "C"
+    },
+    {
+      "number": 91,
+      "section": "Blood Groups & Transfusion",
+      "question": "Transfusion is indicated in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypertension"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Hyperglycaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Blood loss during surgery"
+        }
+      ],
+      "answer": "D. Blood loss during surgery",
+      "explanation": "Transfusion replaces lost blood, e.g. during surgery or injury.",
+      "correct": "D"
+    },
+    {
+      "number": 92,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Another name for haemolytic disease of the newborn is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pernicious anaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Erythroblastosis fetalis"
+        },
+        {
+          "letter": "C",
+          "text": "Thalassaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Aplastic anaemia"
+        }
+      ],
+      "answer": "B. Erythroblastosis fetalis",
+      "explanation": "Haemolytic disease of the newborn is also called erythroblastosis fetalis.",
+      "correct": "B"
+    },
+    {
+      "number": 93,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "HDN typically occurs when:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both parents are Rh-negative"
+        },
+        {
+          "letter": "B",
+          "text": "Both are Rh-positive"
+        },
+        {
+          "letter": "C",
+          "text": "An Rh-negative mother carries an Rh-positive fetus"
+        },
+        {
+          "letter": "D",
+          "text": "An Rh-positive mother carries an Rh-negative fetus"
+        }
+      ],
+      "answer": "C. An Rh-negative mother carries an Rh-positive fetus",
+      "explanation": "An Rh– mother makes anti-Rh antibodies against Rh+ fetal cells.",
+      "correct": "C"
+    },
+    {
+      "number": 94,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "The most severe form of HDN is due to:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Rh incompatibility"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin B12 deficiency"
+        },
+        {
+          "letter": "D",
+          "text": "ABO incompatibility"
+        }
+      ],
+      "answer": "B. Rh incompatibility",
+      "explanation": "Rh incompatibility produces the most severe form of HDN.",
+      "correct": "B"
+    },
+    {
+      "number": 95,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "ABO incompatibility causing HDN is generally:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Less severe"
+        },
+        {
+          "letter": "B",
+          "text": "Identical to Rh"
+        },
+        {
+          "letter": "C",
+          "text": "More severe"
+        },
+        {
+          "letter": "D",
+          "text": "Always fatal"
+        }
+      ],
+      "answer": "A. Less severe",
+      "explanation": "ABO incompatibility can also cause HDN but is generally milder.",
+      "correct": "A"
+    },
+    {
+      "number": 96,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "HDN is a type of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thrombocytopenia"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Leukaemia"
+        }
+      ],
+      "answer": "C. Anaemia",
+      "explanation": "HDN destroys fetal RBCs, so it is a form of anaemia.",
+      "correct": "C"
+    },
+    {
+      "number": 97,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Maternal antibodies in HDN are of which class?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IgG"
+        },
+        {
+          "letter": "B",
+          "text": "IgM"
+        },
+        {
+          "letter": "C",
+          "text": "IgE"
+        },
+        {
+          "letter": "D",
+          "text": "IgA"
+        }
+      ],
+      "answer": "A. IgG",
+      "explanation": "The maternal antibodies are IgG.",
+      "correct": "A"
+    },
+    {
+      "number": 98,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Why are IgG antibodies able to cause HDN?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "They are produced in the placenta"
+        },
+        {
+          "letter": "B",
+          "text": "They cross the placenta"
+        },
+        {
+          "letter": "C",
+          "text": "They are very small cells"
+        },
+        {
+          "letter": "D",
+          "text": "They are produced by the fetus"
+        }
+      ],
+      "answer": "B. They cross the placenta",
+      "explanation": "IgG can cross the placenta and reach the fetal circulation.",
+      "correct": "B"
+    },
+    {
+      "number": 99,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Sensitisation of the Rh– mother usually occurs:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "At conception"
+        },
+        {
+          "letter": "B",
+          "text": "During breastfeeding"
+        },
+        {
+          "letter": "C",
+          "text": "In the first week of gestation"
+        },
+        {
+          "letter": "D",
+          "text": "At delivery of the first Rh+ baby"
+        }
+      ],
+      "answer": "D. At delivery of the first Rh+ baby",
+      "explanation": "Fetal Rh+ cells usually enter maternal blood at delivery, sensitising the mother.",
+      "correct": "D"
+    },
+    {
+      "number": 100,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "The first Rh+ baby is usually unaffected because:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The placenta blocks Rh"
+        },
+        {
+          "letter": "B",
+          "text": "Fetal blood has no Rh"
+        },
+        {
+          "letter": "C",
+          "text": "Mother is immune"
+        },
+        {
+          "letter": "D",
+          "text": "Antibodies are made only after fetal cells enter maternal blood at delivery"
+        }
+      ],
+      "answer": "D. Antibodies are made only after fetal cells enter maternal blood at delivery",
+      "explanation": "Sensitisation happens at the first delivery, so antibodies are not yet present to harm the first baby.",
+      "correct": "D"
+    },
+    {
+      "number": 101,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "In HDN, antibody-coated fetal RBCs are destroyed by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fetal heart"
+        },
+        {
+          "letter": "B",
+          "text": "Fetal spleen and liver"
+        },
+        {
+          "letter": "C",
+          "text": "Placenta only"
+        },
+        {
+          "letter": "D",
+          "text": "Maternal kidney"
+        }
+      ],
+      "answer": "B. Fetal spleen and liver",
+      "explanation": "Antibody-coated fetal RBCs are removed by the fetal spleen and liver.",
+      "correct": "B"
+    },
+    {
+      "number": 102,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Which clinical features result from HDN?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thrombosis"
+        },
+        {
+          "letter": "B",
+          "text": "Leukocytosis and fever"
+        },
+        {
+          "letter": "C",
+          "text": "Polycythaemia and hypertension"
+        },
+        {
+          "letter": "D",
+          "text": "Anaemia and jaundice"
+        }
+      ],
+      "answer": "D. Anaemia and jaundice",
+      "explanation": "Red cell destruction produces anaemia and jaundice (bilirubin build-up).",
+      "correct": "D"
+    },
+    {
+      "number": 103,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "Preventive treatment for HDN is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Warfarin"
+        },
+        {
+          "letter": "B",
+          "text": "Erythropoietin"
+        },
+        {
+          "letter": "C",
+          "text": "Heparin"
+        },
+        {
+          "letter": "D",
+          "text": "RhoGAM (Rh immunoglobulin)"
+        }
+      ],
+      "answer": "D. RhoGAM (Rh immunoglobulin)",
+      "explanation": "RhoGAM (Rh immunoglobulin) prevents the mother making antibodies.",
+      "correct": "D"
+    },
+    {
+      "number": 104,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "RhoGAM is first given at about:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12 weeks"
+        },
+        {
+          "letter": "B",
+          "text": "40 weeks"
+        },
+        {
+          "letter": "C",
+          "text": "28 weeks of pregnancy"
+        },
+        {
+          "letter": "D",
+          "text": "8 weeks"
+        }
+      ],
+      "answer": "C. 28 weeks of pregnancy",
+      "explanation": "The first dose is given at about 28 weeks of pregnancy.",
+      "correct": "C"
+    },
+    {
+      "number": 105,
+      "section": "Haemolytic Disease of the Newborn",
+      "question": "RhoGAM is given again after birth within at least:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7 days, if the baby is Rh–"
+        },
+        {
+          "letter": "B",
+          "text": "24 hours, if the baby is Rh–"
+        },
+        {
+          "letter": "C",
+          "text": "1 month, always"
+        },
+        {
+          "letter": "D",
+          "text": "72 hours, if the baby is Rh+"
+        }
+      ],
+      "answer": "D. 72 hours, if the baby is Rh+",
+      "explanation": "A second dose is given within 72 hours after birth if the baby is Rh+.",
+      "correct": "D"
+    },
+    {
+      "number": 106,
+      "section": "Red Cell Indices",
+      "question": "Which is a treatment for an affected fetus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron tablets only"
+        },
+        {
+          "letter": "B",
+          "text": "Warfarin"
+        },
+        {
+          "letter": "C",
+          "text": "Plasmapheresis of the baby"
+        },
+        {
+          "letter": "D",
+          "text": "Intrauterine blood transfusion"
+        }
+      ],
+      "answer": "D. Intrauterine blood transfusion",
+      "explanation": "Intrauterine transfusions treat anaemia in the affected fetus.",
+      "correct": "D"
+    },
+    {
+      "number": 107,
+      "section": "Red Cell Indices",
+      "question": "Which may be used for a newborn with HDN?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Anticoagulants only"
+        },
+        {
+          "letter": "B",
+          "text": "Transfusions, IV fluids and ventilator support"
+        },
+        {
+          "letter": "C",
+          "text": "No treatment ever"
+        },
+        {
+          "letter": "D",
+          "text": "Antibiotics only"
+        }
+      ],
+      "answer": "B. Transfusions, IV fluids and ventilator support",
+      "explanation": "Treatment includes transfusions, IV fluids for low BP and ventilation if needed.",
+      "correct": "B"
+    },
+    {
+      "number": 108,
+      "section": "Red Cell Indices",
+      "question": "Which are the three red cell indices?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "MCV, MCH, MCHC"
+        },
+        {
+          "letter": "B",
+          "text": "MCH, ESR, PT"
+        },
+        {
+          "letter": "C",
+          "text": "PCV, ESR, MCV"
+        },
+        {
+          "letter": "D",
+          "text": "Hb, Hct, RBC"
+        }
+      ],
+      "answer": "A. MCV, MCH, MCHC",
+      "explanation": "MCV, MCH and MCHC are the red cell indices from a CBC.",
+      "correct": "A"
+    },
+    {
+      "number": 109,
+      "section": "Red Cell Indices",
+      "question": "MCV stands for:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mean corpuscular volume"
+        },
+        {
+          "letter": "B",
+          "text": "Mean cellular viscosity"
+        },
+        {
+          "letter": "C",
+          "text": "Maximum corpuscular volume"
+        },
+        {
+          "letter": "D",
+          "text": "Mean cell velocity"
+        }
+      ],
+      "answer": "A. Mean corpuscular volume",
+      "explanation": "MCV = mean corpuscular volume.",
+      "correct": "A"
+    },
+    {
+      "number": 110,
+      "section": "Red Cell Indices",
+      "question": "MCV measures the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hb concentration"
+        },
+        {
+          "letter": "B",
+          "text": "Average volume of a single RBC"
+        },
+        {
+          "letter": "C",
+          "text": "RBC count"
+        },
+        {
+          "letter": "D",
+          "text": "Weight of Hb per RBC"
+        }
+      ],
+      "answer": "B. Average volume of a single RBC",
+      "explanation": "MCV is the average volume of a single red cell.",
+      "correct": "B"
+    },
+    {
+      "number": 111,
+      "section": "Red Cell Indices",
+      "question": "Normal MCV is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "32–36 g/dL"
+        },
+        {
+          "letter": "B",
+          "text": "27.5–33.2 pg"
+        },
+        {
+          "letter": "C",
+          "text": "80–100 fL"
+        },
+        {
+          "letter": "D",
+          "text": "4–6 fL"
+        }
+      ],
+      "answer": "C. 80–100 fL",
+      "explanation": "Normal MCV is 80–100 fL.",
+      "correct": "C"
+    },
+    {
+      "number": 112,
+      "section": "Red Cell Indices",
+      "question": "MCH measures the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hb concentration in packed cells"
+        },
+        {
+          "letter": "B",
+          "text": "Average weight of Hb in a single RBC"
+        },
+        {
+          "letter": "C",
+          "text": "Average RBC volume"
+        },
+        {
+          "letter": "D",
+          "text": "Number of RBCs"
+        }
+      ],
+      "answer": "B. Average weight of Hb in a single RBC",
+      "explanation": "MCH is the average weight of Hb in one RBC.",
+      "correct": "B"
+    },
+    {
+      "number": 113,
+      "section": "Red Cell Indices",
+      "question": "Normal MCH is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "32–36 g/dL"
+        },
+        {
+          "letter": "B",
+          "text": "27.5–33.2 pg"
+        },
+        {
+          "letter": "C",
+          "text": "12–16 g/dL"
+        },
+        {
+          "letter": "D",
+          "text": "80–100 fL"
+        }
+      ],
+      "answer": "B. 27.5–33.2 pg",
+      "explanation": "Normal MCH is 27.5–33.2 pg.",
+      "correct": "B"
+    },
+    {
+      "number": 114,
+      "section": "Red Cell Indices",
+      "question": "MCHC measures the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Average Hb concentration in a given volume of RBCs"
+        },
+        {
+          "letter": "B",
+          "text": "RBC diameter"
+        },
+        {
+          "letter": "C",
+          "text": "Average Hb weight per cell"
+        },
+        {
+          "letter": "D",
+          "text": "Average RBC volume"
+        }
+      ],
+      "answer": "A. Average Hb concentration in a given volume of RBCs",
+      "explanation": "MCHC is the average Hb concentration in a given volume of RBCs.",
+      "correct": "A"
+    },
+    {
+      "number": 115,
+      "section": "Red Cell Indices",
+      "question": "Normal MCHC is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "27.5–33.2 pg"
+        },
+        {
+          "letter": "B",
+          "text": "80–100 fL"
+        },
+        {
+          "letter": "C",
+          "text": "40–50 %"
+        },
+        {
+          "letter": "D",
+          "text": "32–36 g/dL"
+        }
+      ],
+      "answer": "D. 32–36 g/dL",
+      "explanation": "Normal MCHC is 32–36 g/dL.",
+      "correct": "D"
+    },
+    {
+      "number": 116,
+      "section": "Red Cell Indices",
+      "question": "MCV is expressed in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "g/dL"
+        },
+        {
+          "letter": "B",
+          "text": "Femtolitres (fL)"
+        },
+        {
+          "letter": "C",
+          "text": "mmHg"
+        },
+        {
+          "letter": "D",
+          "text": "Picograms"
+        }
+      ],
+      "answer": "B. Femtolitres (fL)",
+      "explanation": "MCV is measured in femtolitres (10⁻¹⁵ L).",
+      "correct": "B"
+    },
+    {
+      "number": 117,
+      "section": "Red Cell Indices",
+      "question": "MCH is expressed in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Femtolitres"
+        },
+        {
+          "letter": "B",
+          "text": "g/dL"
+        },
+        {
+          "letter": "C",
+          "text": "Picograms (pg)"
+        },
+        {
+          "letter": "D",
+          "text": "Litres"
+        }
+      ],
+      "answer": "C. Picograms (pg)",
+      "explanation": "MCH is measured in picograms (10⁻¹² g).",
+      "correct": "C"
+    },
+    {
+      "number": 118,
+      "section": "Red Cell Indices",
+      "question": "MCV is calculated as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hb × 100 ÷ Hct"
+        },
+        {
+          "letter": "B",
+          "text": "Hct (%) × 10 ÷ RBC count"
+        },
+        {
+          "letter": "C",
+          "text": "Hb × 10 ÷ RBC count"
+        },
+        {
+          "letter": "D",
+          "text": "Hct ÷ Hb"
+        }
+      ],
+      "answer": "B. Hct (%) × 10 ÷ RBC count",
+      "explanation": "MCV = Hct (%) × 10 ÷ RBC count (×10¹²/L).",
+      "correct": "B"
+    },
+    {
+      "number": 119,
+      "section": "Red Cell Indices",
+      "question": "MCHC is calculated as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hb × 10 ÷ RBC"
+        },
+        {
+          "letter": "B",
+          "text": "RBC ÷ Hb"
+        },
+        {
+          "letter": "C",
+          "text": "Hb × 100 ÷ Hct (%)"
+        },
+        {
+          "letter": "D",
+          "text": "Hct × 10 ÷ RBC"
+        }
+      ],
+      "answer": "C. Hb × 100 ÷ Hct (%)",
+      "explanation": "MCHC = Hb (g/dL) × 100 ÷ Hct (%).",
+      "correct": "C"
+    },
+    {
+      "number": 120,
+      "section": "Red Cell Indices",
+      "question": "MCH is calculated as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hb × 10 ÷ RBC count"
+        },
+        {
+          "letter": "B",
+          "text": "Hb × 100 ÷ Hct"
+        },
+        {
+          "letter": "C",
+          "text": "Hct × 10 ÷ RBC count"
+        },
+        {
+          "letter": "D",
+          "text": "Hb ÷ MCV"
+        }
+      ],
+      "answer": "A. Hb × 10 ÷ RBC count",
+      "explanation": "MCH = Hb (g/dL) × 10 ÷ RBC count (×10¹²/L).",
+      "correct": "A"
+    },
+    {
+      "number": 121,
+      "section": "Red Cell Indices",
+      "question": "A high MCV indicates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Macrocytic RBCs"
+        },
+        {
+          "letter": "B",
+          "text": "Hypochromic RBCs"
+        },
+        {
+          "letter": "C",
+          "text": "Normal RBCs"
+        },
+        {
+          "letter": "D",
+          "text": "Microcytic RBCs"
+        }
+      ],
+      "answer": "A. Macrocytic RBCs",
+      "explanation": "High MCV means larger-than-normal cells (macrocytic).",
+      "correct": "A"
+    },
+    {
+      "number": 122,
+      "section": "Red Cell Indices",
+      "question": "A low MCV indicates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Normocytic RBCs"
+        },
+        {
+          "letter": "B",
+          "text": "Macrocytic RBCs"
+        },
+        {
+          "letter": "C",
+          "text": "Hyperchromic RBCs"
+        },
+        {
+          "letter": "D",
+          "text": "Microcytic RBCs"
+        }
+      ],
+      "answer": "D. Microcytic RBCs",
+      "explanation": "Low MCV means smaller-than-normal cells (microcytic).",
+      "correct": "D"
+    },
+    {
+      "number": 123,
+      "section": "Red Cell Indices",
+      "question": "A low MCHC indicates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Normochromic cells"
+        },
+        {
+          "letter": "B",
+          "text": "Macrocytic cells"
+        },
+        {
+          "letter": "C",
+          "text": "Hyperchromic cells"
+        },
+        {
+          "letter": "D",
+          "text": "Hypochromic cells"
+        }
+      ],
+      "answer": "D. Hypochromic cells",
+      "explanation": "Low MCHC means pale cells with too little Hb (hypochromic).",
+      "correct": "D"
+    },
+    {
+      "number": 124,
+      "section": "Red Cell Indices",
+      "question": "A high MCHC (e.g. spherocytosis) indicates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypochromic cells"
+        },
+        {
+          "letter": "B",
+          "text": "Hyperchromic cells"
+        },
+        {
+          "letter": "C",
+          "text": "Microcytic cells"
+        },
+        {
+          "letter": "D",
+          "text": "Normal cells"
+        }
+      ],
+      "answer": "B. Hyperchromic cells",
+      "explanation": "High MCHC means over-concentrated Hb (hyperchromic), e.g. spherocytosis.",
+      "correct": "B"
+    },
+    {
+      "number": 125,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Low MCV and low MCHC are seen in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron deficiency anaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Aplastic anaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin B12 deficiency"
+        },
+        {
+          "letter": "D",
+          "text": "Haemolytic anaemia"
+        }
+      ],
+      "answer": "A. Iron deficiency anaemia",
+      "explanation": "Small, pale cells are typical of iron deficiency.",
+      "correct": "A"
+    },
+    {
+      "number": 126,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "High MCV is typical of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Thalassaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Acute blood loss"
+        },
+        {
+          "letter": "D",
+          "text": "Vitamin B12 or folate deficiency"
+        }
+      ],
+      "answer": "D. Vitamin B12 or folate deficiency",
+      "explanation": "B12/folate deficiency impairs DNA synthesis and produces large (macrocytic) cells.",
+      "correct": "D"
+    },
+    {
+      "number": 127,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Microcytic hypochromic anaemia includes:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Folate deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Pernicious anaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Aplastic anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Iron deficiency and thalassaemia"
+        }
+      ],
+      "answer": "D. Iron deficiency and thalassaemia",
+      "explanation": "Iron deficiency and thalassaemia give small (micro) pale (hypo) cells.",
+      "correct": "D"
+    },
+    {
+      "number": 128,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which anaemia has normal red cell indices?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Thalassaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Anaemia of blood loss / haemolytic anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "B12 deficiency"
+        }
+      ],
+      "answer": "C. Anaemia of blood loss / haemolytic anaemia",
+      "explanation": "In normocytic normochromic anaemia, cell size and Hb content are normal; only the number is low.",
+      "correct": "C"
+    },
+    {
+      "number": 129,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Red cell indices are measured in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Blood culture"
+        },
+        {
+          "letter": "B",
+          "text": "A urine test"
+        },
+        {
+          "letter": "C",
+          "text": "A complete blood count (CBC)"
+        },
+        {
+          "letter": "D",
+          "text": "ECG"
+        }
+      ],
+      "answer": "C. A complete blood count (CBC)",
+      "explanation": "The indices are calculated from a complete blood count (CBC).",
+      "correct": "C"
+    },
+    {
+      "number": 130,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "The normal clotting time is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "20–30 minutes"
+        },
+        {
+          "letter": "B",
+          "text": "8–15 minutes"
+        },
+        {
+          "letter": "C",
+          "text": "1–9 minutes"
+        },
+        {
+          "letter": "D",
+          "text": "30–60 seconds"
+        }
+      ],
+      "answer": "B. 8–15 minutes",
+      "explanation": "Normal clotting time is 8–15 minutes.",
+      "correct": "B"
+    },
+    {
+      "number": 131,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "The normal bleeding time is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–9 minutes"
+        },
+        {
+          "letter": "B",
+          "text": "8–15 minutes"
+        },
+        {
+          "letter": "C",
+          "text": "30–60 minutes"
+        },
+        {
+          "letter": "D",
+          "text": "10–20 seconds"
+        }
+      ],
+      "answer": "A. 1–9 minutes",
+      "explanation": "Normal bleeding time is 1–9 minutes.",
+      "correct": "A"
+    },
+    {
+      "number": 132,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Bleeding time is used to evaluate:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Liver function"
+        },
+        {
+          "letter": "B",
+          "text": "RBC count"
+        },
+        {
+          "letter": "C",
+          "text": "Factor VIII level"
+        },
+        {
+          "letter": "D",
+          "text": "Platelet function"
+        }
+      ],
+      "answer": "D. Platelet function",
+      "explanation": "Bleeding time depends on platelet plug formation, so it tests platelet function.",
+      "correct": "D"
+    },
+    {
+      "number": 133,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Clotting time may be prolonged in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Haemophilia"
+        },
+        {
+          "letter": "C",
+          "text": "Anaemia of chronic disease"
+        },
+        {
+          "letter": "D",
+          "text": "Polycythaemia"
+        }
+      ],
+      "answer": "B. Haemophilia",
+      "explanation": "Haemophilia lacks factor VIII or IX, delaying clot formation.",
+      "correct": "B"
+    },
+    {
+      "number": 134,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which causes prolonged clotting time?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vitamin C deficiency"
+        },
+        {
+          "letter": "B",
+          "text": "Folate excess"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin K deficiency"
+        },
+        {
+          "letter": "D",
+          "text": "Excess vitamin A"
+        }
+      ],
+      "answer": "C. Vitamin K deficiency",
+      "explanation": "Vitamin K is needed to make factors II, VII, IX and X; lack prolongs clotting.",
+      "correct": "C"
+    },
+    {
+      "number": 135,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which causes prolonged clotting time?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Asthma"
+        },
+        {
+          "letter": "C",
+          "text": "Severe liver disease"
+        },
+        {
+          "letter": "D",
+          "text": "Hypertension"
+        }
+      ],
+      "answer": "C. Severe liver disease",
+      "explanation": "The liver makes most clotting factors, so severe liver disease prolongs clotting.",
+      "correct": "C"
+    },
+    {
+      "number": 136,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Clotting time is used to monitor therapy with:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Insulin"
+        },
+        {
+          "letter": "B",
+          "text": "Erythropoietin"
+        },
+        {
+          "letter": "C",
+          "text": "Iron"
+        },
+        {
+          "letter": "D",
+          "text": "Heparin"
+        }
+      ],
+      "answer": "D. Heparin",
+      "explanation": "Clotting time is used to monitor heparin therapy.",
+      "correct": "D"
+    },
+    {
+      "number": 137,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Haemophilia A is due to deficiency of factor:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "XI"
+        },
+        {
+          "letter": "B",
+          "text": "IX"
+        },
+        {
+          "letter": "C",
+          "text": "VIII"
+        },
+        {
+          "letter": "D",
+          "text": "VII"
+        }
+      ],
+      "answer": "C. VIII",
+      "explanation": "Haemophilia A is factor VIII deficiency.",
+      "correct": "C"
+    },
+    {
+      "number": 138,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Haemophilia B (Christmas disease) is due to deficiency of factor:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "X"
+        },
+        {
+          "letter": "B",
+          "text": "IX"
+        },
+        {
+          "letter": "C",
+          "text": "VIII"
+        },
+        {
+          "letter": "D",
+          "text": "XII"
+        }
+      ],
+      "answer": "B. IX",
+      "explanation": "Haemophilia B (Christmas disease) is factor IX deficiency.",
+      "correct": "B"
+    },
+    {
+      "number": 139,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Vitamin K is needed for synthesis of factors:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "I, V, VIII, XIII"
+        },
+        {
+          "letter": "B",
+          "text": "VIII, XI, XII, XIII"
+        },
+        {
+          "letter": "C",
+          "text": "III, IV, V, VI"
+        },
+        {
+          "letter": "D",
+          "text": "II, VII, IX and X"
+        }
+      ],
+      "answer": "D. II, VII, IX and X",
+      "explanation": "Vitamin K-dependent factors are II, VII, IX and X.",
+      "correct": "D"
+    },
+    {
+      "number": 140,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "The Ivy method uses a BP cuff inflated to:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "120 mmHg"
+        },
+        {
+          "letter": "B",
+          "text": "80 mmHg"
+        },
+        {
+          "letter": "C",
+          "text": "10 mmHg"
+        },
+        {
+          "letter": "D",
+          "text": "40 mmHg"
+        }
+      ],
+      "answer": "D. 40 mmHg",
+      "explanation": "The cuff is inflated to 40 mmHg to standardise capillary pressure.",
+      "correct": "D"
+    },
+    {
+      "number": 141,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "In the Ivy method the puncture site is the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ear lobe"
+        },
+        {
+          "letter": "B",
+          "text": "Fingertip"
+        },
+        {
+          "letter": "C",
+          "text": "Heel"
+        },
+        {
+          "letter": "D",
+          "text": "Forearm"
+        }
+      ],
+      "answer": "D. Forearm",
+      "explanation": "The Ivy method uses the forearm.",
+      "correct": "D"
+    },
+    {
+      "number": 142,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "In the Duke method the puncture is made on the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ear lobe"
+        },
+        {
+          "letter": "B",
+          "text": "Forearm"
+        },
+        {
+          "letter": "C",
+          "text": "Fingertip"
+        },
+        {
+          "letter": "D",
+          "text": "Heel"
+        }
+      ],
+      "answer": "A. Ear lobe",
+      "explanation": "The Duke method uses a puncture of the ear lobe.",
+      "correct": "A"
+    },
+    {
+      "number": 143,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "In the Duke method blood is blotted every:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "30 seconds"
+        },
+        {
+          "letter": "B",
+          "text": "2 minutes"
+        },
+        {
+          "letter": "C",
+          "text": "5 minutes"
+        },
+        {
+          "letter": "D",
+          "text": "10 seconds"
+        }
+      ],
+      "answer": "A. 30 seconds",
+      "explanation": "In the Duke method blood is blotted every 30 seconds.",
+      "correct": "A"
+    },
+    {
+      "number": 144,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which method is more accurate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ivy method"
+        },
+        {
+          "letter": "B",
+          "text": "Both are equally accurate"
+        },
+        {
+          "letter": "C",
+          "text": "Neither"
+        },
+        {
+          "letter": "D",
+          "text": "Duke method"
+        }
+      ],
+      "answer": "A. Ivy method",
+      "explanation": "The Ivy method is standardised with a cuff, so it is more accurate than Duke.",
+      "correct": "A"
+    },
+    {
+      "number": 145,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which material is used to blot blood in bleeding time tests?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gauze"
+        },
+        {
+          "letter": "B",
+          "text": "Paper towel"
+        },
+        {
+          "letter": "C",
+          "text": "Cotton wool"
+        },
+        {
+          "letter": "D",
+          "text": "Whatman No. 1 filter paper"
+        }
+      ],
+      "answer": "D. Whatman No. 1 filter paper",
+      "explanation": "Whatman No. 1 circular filter paper is used to blot blood.",
+      "correct": "D"
+    },
+    {
+      "number": 146,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Why is bleeding time considered unreliable?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It needs no equipment"
+        },
+        {
+          "letter": "B",
+          "text": "It is too accurate"
+        },
+        {
+          "letter": "C",
+          "text": "It only measures RBCs"
+        },
+        {
+          "letter": "D",
+          "text": "Results vary with site and depth of puncture"
+        }
+      ],
+      "answer": "D. Results vary with site and depth of puncture",
+      "explanation": "Results vary with the site and depth of the puncture.",
+      "correct": "D"
+    },
+    {
+      "number": 147,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Prothrombin time (PT) assesses the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelet count"
+        },
+        {
+          "letter": "B",
+          "text": "Intrinsic pathway only"
+        },
+        {
+          "letter": "C",
+          "text": "Extrinsic pathway"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinolysis"
+        }
+      ],
+      "answer": "C. Extrinsic pathway",
+      "explanation": "PT uses tissue factor, so it reflects the extrinsic pathway.",
+      "correct": "C"
+    },
+    {
+      "number": 148,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "PT is added with tissue factor (thromboplastin) and:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vitamin K"
+        },
+        {
+          "letter": "B",
+          "text": "Sodium"
+        },
+        {
+          "letter": "C",
+          "text": "Iron"
+        },
+        {
+          "letter": "D",
+          "text": "Calcium"
+        }
+      ],
+      "answer": "D. Calcium",
+      "explanation": "Tissue thromboplastin plus calcium are added to plasma in PT.",
+      "correct": "D"
+    },
+    {
+      "number": 149,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "PT is used to monitor therapy with:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Warfarin"
+        },
+        {
+          "letter": "B",
+          "text": "Heparin"
+        },
+        {
+          "letter": "C",
+          "text": "Aspirin"
+        },
+        {
+          "letter": "D",
+          "text": "Iron"
+        }
+      ],
+      "answer": "A. Warfarin",
+      "explanation": "PT is used to monitor warfarin therapy.",
+      "correct": "A"
+    },
+    {
+      "number": 150,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "PT is prolonged in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Liver disease"
+        },
+        {
+          "letter": "C",
+          "text": "Hypertension"
+        },
+        {
+          "letter": "D",
+          "text": "Iron deficiency"
+        }
+      ],
+      "answer": "B. Liver disease",
+      "explanation": "The liver makes factors VII, X, V, II and fibrinogen, so liver disease prolongs PT.",
+      "correct": "B"
+    },
+    {
+      "number": 151,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Thrombocytopenic purpura is due to:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low RBC count"
+        },
+        {
+          "letter": "B",
+          "text": "Low platelet count"
+        },
+        {
+          "letter": "C",
+          "text": "Excess platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Low factor VIII"
+        }
+      ],
+      "answer": "B. Low platelet count",
+      "explanation": "Thrombocytopenic purpura means low platelets.",
+      "correct": "B"
+    },
+    {
+      "number": 152,
+      "section": "Clotting Time, Bleeding Time & PT",
+      "question": "Which are commonly used anticoagulants?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin and warfarin"
+        },
+        {
+          "letter": "B",
+          "text": "Insulin and heparin"
+        },
+        {
+          "letter": "C",
+          "text": "Warfarin and vitamin K"
+        },
+        {
+          "letter": "D",
+          "text": "Aspirin and iron"
+        }
+      ],
+      "answer": "A. Heparin and warfarin",
+      "explanation": "Heparin and warfarin are the commonly used anticoagulants.",
+      "correct": "A"
+    },
+    {
+      "number": 153,
+      "section": "Anaemia",
+      "question": "Anaemia is defined as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Raised WBC count"
+        },
+        {
+          "letter": "B",
+          "text": "Raised platelet count"
+        },
+        {
+          "letter": "C",
+          "text": "Excess Hb"
+        },
+        {
+          "letter": "D",
+          "text": "RBC number or Hb concentration lower than normal"
+        }
+      ],
+      "answer": "D. RBC number or Hb concentration lower than normal",
+      "explanation": "Anaemia is a reduced RBC number or Hb concentration.",
+      "correct": "D"
+    },
+    {
+      "number": 154,
+      "section": "Anaemia",
+      "question": "Haemoglobin is needed to:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Digest proteins"
+        },
+        {
+          "letter": "B",
+          "text": "Produce antibodies"
+        },
+        {
+          "letter": "C",
+          "text": "Form clots"
+        },
+        {
+          "letter": "D",
+          "text": "Carry oxygen"
+        }
+      ],
+      "answer": "D. Carry oxygen",
+      "explanation": "Hb carries oxygen; too little reduces oxygen delivery.",
+      "correct": "D"
+    },
+    {
+      "number": 155,
+      "section": "Anaemia",
+      "question": "Which is a symptom of anaemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypertension"
+        },
+        {
+          "letter": "B",
+          "text": "Weight gain"
+        },
+        {
+          "letter": "C",
+          "text": "Fatigue and shortness of breath"
+        },
+        {
+          "letter": "D",
+          "text": "Fever only"
+        }
+      ],
+      "answer": "C. Fatigue and shortness of breath",
+      "explanation": "Reduced oxygen delivery causes fatigue, weakness, dizziness and breathlessness.",
+      "correct": "C"
+    },
+    {
+      "number": 156,
+      "section": "Anaemia",
+      "question": "According to WHO, anaemia affects what proportion of children under 5?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 %"
+        },
+        {
+          "letter": "B",
+          "text": "20 %"
+        },
+        {
+          "letter": "C",
+          "text": "60 %"
+        },
+        {
+          "letter": "D",
+          "text": "42 %"
+        }
+      ],
+      "answer": "D. 42 %",
+      "explanation": "WHO reports 42 % of children under 5 are anaemic.",
+      "correct": "D"
+    },
+    {
+      "number": 157,
+      "section": "Anaemia",
+      "question": "According to WHO, anaemia affects what proportion of pregnant women?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 %"
+        },
+        {
+          "letter": "B",
+          "text": "40 %"
+        },
+        {
+          "letter": "C",
+          "text": "80 %"
+        },
+        {
+          "letter": "D",
+          "text": "65 %"
+        }
+      ],
+      "answer": "B. 40 %",
+      "explanation": "About 40 % of pregnant women are anaemic (WHO).",
+      "correct": "B"
+    },
+    {
+      "number": 158,
+      "section": "Anaemia",
+      "question": "Anaemia by morphology is classified as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypo-, hyper-, normo-volaemic"
+        },
+        {
+          "letter": "B",
+          "text": "Acute, chronic, severe"
+        },
+        {
+          "letter": "C",
+          "text": "Microcytic, macrocytic, normocytic"
+        },
+        {
+          "letter": "D",
+          "text": "Primary, secondary"
+        }
+      ],
+      "answer": "C. Microcytic, macrocytic, normocytic",
+      "explanation": "Morphology uses cell size: microcytic, macrocytic or normocytic.",
+      "correct": "C"
+    },
+    {
+      "number": 159,
+      "section": "Anaemia",
+      "question": "Anaemia by cause is classified as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypochromic, hyperchromic"
+        },
+        {
+          "letter": "B",
+          "text": "Acute and chronic only"
+        },
+        {
+          "letter": "C",
+          "text": "Blood loss, inadequate production, excessive destruction"
+        },
+        {
+          "letter": "D",
+          "text": "Microcytic, macrocytic, normocytic"
+        }
+      ],
+      "answer": "C. Blood loss, inadequate production, excessive destruction",
+      "explanation": "By cause: blood loss, inadequate production, excessive destruction.",
+      "correct": "C"
+    },
+    {
+      "number": 160,
+      "section": "Anaemia",
+      "question": "The most common type of anaemia is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aplastic anaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Pernicious anaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Iron deficiency anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Sickle cell anaemia"
+        }
+      ],
+      "answer": "C. Iron deficiency anaemia",
+      "explanation": "Iron deficiency is the most common type of anaemia.",
+      "correct": "C"
+    },
+    {
+      "number": 161,
+      "section": "Anaemia",
+      "question": "Iron deficiency anaemia is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Microcytic hypochromic"
+        },
+        {
+          "letter": "B",
+          "text": "Macrocytic hyperchromic"
+        },
+        {
+          "letter": "C",
+          "text": "Macrocytic normochromic"
+        },
+        {
+          "letter": "D",
+          "text": "Normocytic normochromic"
+        }
+      ],
+      "answer": "A. Microcytic hypochromic",
+      "explanation": "Iron deficiency gives small (microcytic) pale (hypochromic) cells.",
+      "correct": "A"
+    },
+    {
+      "number": 162,
+      "section": "Anaemia",
+      "question": "Which is a cause of iron deficiency anaemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Excess dietary iron"
+        },
+        {
+          "letter": "B",
+          "text": "Excess vitamin C"
+        },
+        {
+          "letter": "C",
+          "text": "Hookworm infestation"
+        },
+        {
+          "letter": "D",
+          "text": "Polycythaemia"
+        }
+      ],
+      "answer": "C. Hookworm infestation",
+      "explanation": "Hookworms feed on blood in the gut, causing chronic blood loss and iron loss.",
+      "correct": "C"
+    },
+    {
+      "number": 163,
+      "section": "Anaemia",
+      "question": "Which causes iron deficiency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypertension"
+        },
+        {
+          "letter": "B",
+          "text": "Menorrhagia"
+        },
+        {
+          "letter": "C",
+          "text": "Excess folate"
+        },
+        {
+          "letter": "D",
+          "text": "Amenorrhoea"
+        }
+      ],
+      "answer": "B. Menorrhagia",
+      "explanation": "Heavy menstrual bleeding causes chronic iron loss.",
+      "correct": "B"
+    },
+    {
+      "number": 164,
+      "section": "Anaemia",
+      "question": "Gastrectomy causes iron deficiency because:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets are lost"
+        },
+        {
+          "letter": "B",
+          "text": "Intrinsic factor is lost"
+        },
+        {
+          "letter": "C",
+          "text": "Iron is made in the stomach"
+        },
+        {
+          "letter": "D",
+          "text": "HCl is needed for iron absorption"
+        }
+      ],
+      "answer": "D. HCl is needed for iron absorption",
+      "explanation": "Stomach acid (HCl) is needed to absorb iron; removing the stomach reduces absorption.",
+      "correct": "D"
+    },
+    {
+      "number": 165,
+      "section": "Anaemia",
+      "question": "Which physiological states increase iron needs?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Old age only"
+        },
+        {
+          "letter": "B",
+          "text": "Fasting"
+        },
+        {
+          "letter": "C",
+          "text": "Sleep"
+        },
+        {
+          "letter": "D",
+          "text": "Pregnancy and growth spurts"
+        }
+      ],
+      "answer": "D. Pregnancy and growth spurts",
+      "explanation": "Pregnancy and growth spurts increase iron demand.",
+      "correct": "D"
+    },
+    {
+      "number": 166,
+      "section": "Anaemia",
+      "question": "Which is a malabsorption cause of iron deficiency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haemophilia"
+        },
+        {
+          "letter": "B",
+          "text": "Thalassaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Coeliac disease"
+        },
+        {
+          "letter": "D",
+          "text": "Aplastic anaemia"
+        }
+      ],
+      "answer": "C. Coeliac disease",
+      "explanation": "Coeliac disease damages the gut lining, so iron is poorly absorbed.",
+      "correct": "C"
+    },
+    {
+      "number": 167,
+      "section": "Anaemia",
+      "question": "Iron deficiency leads to impaired production of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrinogen"
+        },
+        {
+          "letter": "B",
+          "text": "Globulin"
+        },
+        {
+          "letter": "C",
+          "text": "Albumin"
+        },
+        {
+          "letter": "D",
+          "text": "Haem"
+        }
+      ],
+      "answer": "D. Haem",
+      "explanation": "Iron is needed to make haem; lack reduces Hb and RBC production.",
+      "correct": "D"
+    },
+    {
+      "number": 168,
+      "section": "Anaemia",
+      "question": "Thalassaemia results from abnormal synthesis of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelet proteins"
+        },
+        {
+          "letter": "B",
+          "text": "α and β chains of Hb"
+        },
+        {
+          "letter": "C",
+          "text": "Clotting factors"
+        },
+        {
+          "letter": "D",
+          "text": "Haem group"
+        }
+      ],
+      "answer": "B. α and β chains of Hb",
+      "explanation": "Thalassaemia is abnormal synthesis of α or β globin chains.",
+      "correct": "B"
+    },
+    {
+      "number": 169,
+      "section": "Anaemia",
+      "question": "Thalassaemia is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Normocytic normochromic"
+        },
+        {
+          "letter": "B",
+          "text": "Macrocytic"
+        },
+        {
+          "letter": "C",
+          "text": "Microcytic hypochromic"
+        },
+        {
+          "letter": "D",
+          "text": "Hyperchromic"
+        }
+      ],
+      "answer": "C. Microcytic hypochromic",
+      "explanation": "Reduced Hb synthesis gives small, pale cells.",
+      "correct": "C"
+    },
+    {
+      "number": 170,
+      "section": "Anaemia",
+      "question": "Haemoglobin consists of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two subunits"
+        },
+        {
+          "letter": "B",
+          "text": "Four subunits, each with a polypeptide chain and a haem group"
+        },
+        {
+          "letter": "C",
+          "text": "One chain only"
+        },
+        {
+          "letter": "D",
+          "text": "Six subunits"
+        }
+      ],
+      "answer": "B. Four subunits, each with a polypeptide chain and a haem group",
+      "explanation": "Hb has four subunits, each with a globin chain and a haem group.",
+      "correct": "B"
+    },
+    {
+      "number": 171,
+      "section": "Anaemia",
+      "question": "Anaemia of chronic disease is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Macrocytic"
+        },
+        {
+          "letter": "B",
+          "text": "Always normal"
+        },
+        {
+          "letter": "C",
+          "text": "Hyperchromic"
+        },
+        {
+          "letter": "D",
+          "text": "Microcytic hypochromic"
+        }
+      ],
+      "answer": "D. Microcytic hypochromic",
+      "explanation": "Chronic inflammation causes microcytic hypochromic anaemia.",
+      "correct": "D"
+    },
+    {
+      "number": 172,
+      "section": "Anaemia",
+      "question": "Aplastic anaemia is caused by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Failure or suppression of bone marrow"
+        },
+        {
+          "letter": "B",
+          "text": "B12 deficiency"
+        },
+        {
+          "letter": "C",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "D",
+          "text": "Excess haemolysis"
+        }
+      ],
+      "answer": "A. Failure or suppression of bone marrow",
+      "explanation": "Aplastic anaemia is destruction or suppression of bone marrow function.",
+      "correct": "A"
+    },
+    {
+      "number": 173,
+      "section": "Anaemia",
+      "question": "Aplastic anaemia results in deficiency of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "WBCs only"
+        },
+        {
+          "letter": "B",
+          "text": "All blood cell types"
+        },
+        {
+          "letter": "C",
+          "text": "Platelets only"
+        },
+        {
+          "letter": "D",
+          "text": "RBCs only"
+        }
+      ],
+      "answer": "B. All blood cell types",
+      "explanation": "The marrow fails, so all blood cell types are reduced.",
+      "correct": "B"
+    },
+    {
+      "number": 174,
+      "section": "Anaemia",
+      "question": "Aplastic anaemia is typically:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperchromic"
+        },
+        {
+          "letter": "B",
+          "text": "Microcytic hypochromic"
+        },
+        {
+          "letter": "C",
+          "text": "Macrocytic"
+        },
+        {
+          "letter": "D",
+          "text": "Normocytic normochromic"
+        }
+      ],
+      "answer": "D. Normocytic normochromic",
+      "explanation": "Cells are normal in size and Hb, but numbers are low.",
+      "correct": "D"
+    },
+    {
+      "number": 175,
+      "section": "Anaemia",
+      "question": "Haemolytic anaemia involves:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Folate lack"
+        },
+        {
+          "letter": "B",
+          "text": "Abnormal breakdown of RBCs"
+        },
+        {
+          "letter": "C",
+          "text": "Iron loss"
+        },
+        {
+          "letter": "D",
+          "text": "Failure of bone marrow"
+        }
+      ],
+      "answer": "B. Abnormal breakdown of RBCs",
+      "explanation": "Haemolytic anaemia is abnormal, premature breakdown of RBCs.",
+      "correct": "B"
+    },
+    {
+      "number": 176,
+      "section": "Anaemia",
+      "question": "Sickle cell anaemia is an example of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Megaloblastic anaemia"
+        },
+        {
+          "letter": "B",
+          "text": "Aplastic anaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Intrinsic haemolytic anaemia"
+        },
+        {
+          "letter": "D",
+          "text": "Extrinsic haemolytic anaemia"
+        }
+      ],
+      "answer": "C. Intrinsic haemolytic anaemia",
+      "explanation": "Sickle cell disease is a Hb defect inside the cell – an intrinsic cause.",
+      "correct": "C"
+    },
+    {
+      "number": 177,
+      "section": "Anaemia",
+      "question": "Immune-mediated haemolytic anaemia is classed as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aplastic"
+        },
+        {
+          "letter": "B",
+          "text": "Intrinsic"
+        },
+        {
+          "letter": "C",
+          "text": "Nutritional"
+        },
+        {
+          "letter": "D",
+          "text": "Extrinsic"
+        }
+      ],
+      "answer": "D. Extrinsic",
+      "explanation": "Immune attack or drugs act from outside the cell – extrinsic.",
+      "correct": "D"
+    },
+    {
+      "number": 178,
+      "section": "Anaemia",
+      "question": "Megaloblastic anaemia is caused by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Marrow failure"
+        },
+        {
+          "letter": "B",
+          "text": "Blood loss"
+        },
+        {
+          "letter": "C",
+          "text": "Iron deficiency"
+        },
+        {
+          "letter": "D",
+          "text": "Vitamin B12 or folate deficiency"
+        }
+      ],
+      "answer": "D. Vitamin B12 or folate deficiency",
+      "explanation": "B12 and folate are needed for DNA synthesis in developing RBCs.",
+      "correct": "D"
+    },
+    {
+      "number": 179,
+      "section": "Anaemia",
+      "question": "Megaloblastic anaemia is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Microcytic"
+        },
+        {
+          "letter": "B",
+          "text": "Hypochromic"
+        },
+        {
+          "letter": "C",
+          "text": "Normocytic"
+        },
+        {
+          "letter": "D",
+          "text": "Macrocytic"
+        }
+      ],
+      "answer": "D. Macrocytic",
+      "explanation": "Megaloblastic cells are larger than normal.",
+      "correct": "D"
+    },
+    {
+      "number": 180,
+      "section": "Anaemia",
+      "question": "Pernicious anaemia is due to:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lack of intrinsic factor, causing B12 malabsorption"
+        },
+        {
+          "letter": "B",
+          "text": "Hookworm"
+        },
+        {
+          "letter": "C",
+          "text": "Folate excess"
+        },
+        {
+          "letter": "D",
+          "text": "Iron deficiency"
+        }
+      ],
+      "answer": "A. Lack of intrinsic factor, causing B12 malabsorption",
+      "explanation": "Pernicious anaemia is B12 malabsorption due to absent intrinsic factor.",
+      "correct": "A"
+    },
+    {
+      "number": 181,
+      "section": "Anaemia",
+      "question": "Intrinsic factor is needed for absorption of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Folate"
+        },
+        {
+          "letter": "B",
+          "text": "Vitamin K"
+        },
+        {
+          "letter": "C",
+          "text": "Iron"
+        },
+        {
+          "letter": "D",
+          "text": "Vitamin B12"
+        }
+      ],
+      "answer": "D. Vitamin B12",
+      "explanation": "Intrinsic factor binds vitamin B12 so it can be absorbed.",
+      "correct": "D"
+    },
+    {
+      "number": 182,
+      "section": "Anaemia",
+      "question": "Intrinsic factor is secreted by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chief cells"
+        },
+        {
+          "letter": "B",
+          "text": "Pancreatic cells"
+        },
+        {
+          "letter": "C",
+          "text": "Hepatocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Gastric parietal cells"
+        }
+      ],
+      "answer": "D. Gastric parietal cells",
+      "explanation": "Intrinsic factor comes from gastric parietal cells (the slides say ileum; the ileum absorbs B12).",
+      "correct": "D"
+    },
+    {
+      "number": 183,
+      "section": "Anaemia",
+      "question": "Anaemia due to blood loss is classified as:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Macrocytic"
+        },
+        {
+          "letter": "B",
+          "text": "Normocytic normochromic"
+        },
+        {
+          "letter": "C",
+          "text": "Microcytic hypochromic"
+        },
+        {
+          "letter": "D",
+          "text": "Hyperchromic"
+        }
+      ],
+      "answer": "B. Normocytic normochromic",
+      "explanation": "Blood loss reduces RBC number but size and Hb content remain normal.",
+      "correct": "B"
+    },
+    {
+      "number": 184,
+      "section": "Anaemia",
+      "question": "Haemostasis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Breakdown of clots"
+        },
+        {
+          "letter": "B",
+          "text": "Transport of oxygen"
+        },
+        {
+          "letter": "C",
+          "text": "The process that seals a ruptured vessel and prevents blood loss"
+        },
+        {
+          "letter": "D",
+          "text": "Production of RBCs"
+        }
+      ],
+      "answer": "C. The process that seals a ruptured vessel and prevents blood loss",
+      "explanation": "Haemostasis is the process that seals a ruptured vessel and stops blood loss.",
+      "correct": "C"
+    },
+    {
+      "number": 185,
+      "section": "Anaemia",
+      "question": "The three responses of haemostasis are:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vascular, platelet, clotting"
+        },
+        {
+          "letter": "B",
+          "text": "Clotting, hormonal, vascular"
+        },
+        {
+          "letter": "C",
+          "text": "Platelet, fibrinolytic, immune"
+        },
+        {
+          "letter": "D",
+          "text": "Vascular, immune, platelet"
+        }
+      ],
+      "answer": "A. Vascular, platelet, clotting",
+      "explanation": "Haemostasis has three responses: vascular, platelet and clotting.",
+      "correct": "A"
+    },
+    {
+      "number": 186,
+      "section": "Anaemia",
+      "question": "In vascular response, damaged endothelium secretes:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin"
+        },
+        {
+          "letter": "B",
+          "text": "Vasoconstrictor mediators"
+        },
+        {
+          "letter": "C",
+          "text": "Vasodilators"
+        },
+        {
+          "letter": "D",
+          "text": "Plasmin"
+        }
+      ],
+      "answer": "B. Vasoconstrictor mediators",
+      "explanation": "Endothelial cells secrete vasoconstrictor mediators that tighten smooth muscle.",
+      "correct": "B"
+    },
+    {
+      "number": 187,
+      "section": "Anaemia",
+      "question": "Circular smooth muscle contraction in a vessel wall:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduces vessel diameter"
+        },
+        {
+          "letter": "B",
+          "text": "Shortens the vessel"
+        },
+        {
+          "letter": "C",
+          "text": "Increases flow"
+        },
+        {
+          "letter": "D",
+          "text": "Dissolves clots"
+        }
+      ],
+      "answer": "A. Reduces vessel diameter",
+      "explanation": "Circular muscle narrows the lumen, reducing blood flow.",
+      "correct": "A"
+    },
+    {
+      "number": 188,
+      "section": "Anaemia",
+      "question": "Longitudinal smooth muscle contraction:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduces diameter"
+        },
+        {
+          "letter": "B",
+          "text": "Releases tPA"
+        },
+        {
+          "letter": "C",
+          "text": "Increases diameter"
+        },
+        {
+          "letter": "D",
+          "text": "Shortens the vessel so it retracts into surrounding tissue"
+        }
+      ],
+      "answer": "D. Shortens the vessel so it retracts into surrounding tissue",
+      "explanation": "Longitudinal muscle shortens the vessel so it retracts into surrounding tissue.",
+      "correct": "D"
+    },
+    {
+      "number": 189,
+      "section": "Anaemia",
+      "question": "Vasoconstriction alone completely stops bleeding from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Large arteries"
+        },
+        {
+          "letter": "B",
+          "text": "Veins only"
+        },
+        {
+          "letter": "C",
+          "text": "All vessels"
+        },
+        {
+          "letter": "D",
+          "text": "Small vessels only"
+        }
+      ],
+      "answer": "D. Small vessels only",
+      "explanation": "Vasoconstriction stops bleeding only from small vessels and limits loss from large ones.",
+      "correct": "D"
+    },
+    {
+      "number": 190,
+      "section": "Anaemia",
+      "question": "The platelet plug begins when platelets contact:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exposed collagen"
+        },
+        {
+          "letter": "B",
+          "text": "Albumin"
+        },
+        {
+          "letter": "C",
+          "text": "Plasma"
+        },
+        {
+          "letter": "D",
+          "text": "Heparin"
+        }
+      ],
+      "answer": "A. Exposed collagen",
+      "explanation": "Exposed collagen activates platelets and makes them stick.",
+      "correct": "A"
+    },
+    {
+      "number": 191,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The correct sequence of platelet response is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activation → aggregation → adhesion"
+        },
+        {
+          "letter": "B",
+          "text": "Adhesion → aggregation → activation"
+        },
+        {
+          "letter": "C",
+          "text": "Adhesion → activation → aggregation"
+        },
+        {
+          "letter": "D",
+          "text": "Aggregation → adhesion → activation"
+        }
+      ],
+      "answer": "C. Adhesion → activation → aggregation",
+      "explanation": "Platelets first adhere, then become activated, then aggregate.",
+      "correct": "C"
+    },
+    {
+      "number": 192,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Activated platelets:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dissolve"
+        },
+        {
+          "letter": "B",
+          "text": "Become smaller and round"
+        },
+        {
+          "letter": "C",
+          "text": "Lose granules"
+        },
+        {
+          "letter": "D",
+          "text": "Become spiked and sticky"
+        }
+      ],
+      "answer": "D. Become spiked and sticky",
+      "explanation": "Activation changes platelets into spiked, sticky forms.",
+      "correct": "D"
+    },
+    {
+      "number": 193,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The temporary platelet plug is converted into a permanent clot by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Albumin"
+        },
+        {
+          "letter": "B",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "C",
+          "text": "Heparin"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrin"
+        }
+      ],
+      "answer": "D. Fibrin",
+      "explanation": "Fibrin threads convert the loose platelet plug into a permanent clot.",
+      "correct": "D"
+    },
+    {
+      "number": 194,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "A blood clot contains:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrin, platelets, blood cells and plasma proteins"
+        },
+        {
+          "letter": "B",
+          "text": "Fibrin only"
+        },
+        {
+          "letter": "C",
+          "text": "Platelets only"
+        },
+        {
+          "letter": "D",
+          "text": "Albumin only"
+        }
+      ],
+      "answer": "A. Fibrin, platelets, blood cells and plasma proteins",
+      "explanation": "A clot contains fibrin, platelets, blood cells and plasma proteins.",
+      "correct": "A"
+    },
+    {
+      "number": 195,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Coagulation is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "An enzymatic cascade of clotting factors"
+        },
+        {
+          "letter": "B",
+          "text": "Platelet clumping only"
+        },
+        {
+          "letter": "C",
+          "text": "A purely physical process"
+        },
+        {
+          "letter": "D",
+          "text": "Breakdown of fibrin"
+        }
+      ],
+      "answer": "A. An enzymatic cascade of clotting factors",
+      "explanation": "Coagulation is an enzymatic cascade involving several clotting factors.",
+      "correct": "A"
+    },
+    {
+      "number": 196,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which are the three clotting pathways?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Primary, secondary, tertiary"
+        },
+        {
+          "letter": "B",
+          "text": "Plasmin, thrombin, fibrin"
+        },
+        {
+          "letter": "C",
+          "text": "Vascular, platelet, fibrin"
+        },
+        {
+          "letter": "D",
+          "text": "Intrinsic, extrinsic, common"
+        }
+      ],
+      "answer": "D. Intrinsic, extrinsic, common",
+      "explanation": "Clotting uses the intrinsic, extrinsic and common pathways.",
+      "correct": "D"
+    },
+    {
+      "number": 197,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor I is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thromboplastin"
+        },
+        {
+          "letter": "B",
+          "text": "Prothrombin"
+        },
+        {
+          "letter": "C",
+          "text": "Fibrinogen"
+        },
+        {
+          "letter": "D",
+          "text": "Calcium"
+        }
+      ],
+      "answer": "C. Fibrinogen",
+      "explanation": "Factor I is fibrinogen.",
+      "correct": "C"
+    },
+    {
+      "number": 198,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor II is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proaccelerin"
+        },
+        {
+          "letter": "B",
+          "text": "Tissue factor"
+        },
+        {
+          "letter": "C",
+          "text": "Fibrinogen"
+        },
+        {
+          "letter": "D",
+          "text": "Prothrombin"
+        }
+      ],
+      "answer": "D. Prothrombin",
+      "explanation": "Factor II is prothrombin.",
+      "correct": "D"
+    },
+    {
+      "number": 199,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor III is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hageman factor"
+        },
+        {
+          "letter": "B",
+          "text": "Calcium"
+        },
+        {
+          "letter": "C",
+          "text": "Proconvertin"
+        },
+        {
+          "letter": "D",
+          "text": "Tissue factor (thromboplastin)"
+        }
+      ],
+      "answer": "D. Tissue factor (thromboplastin)",
+      "explanation": "Factor III is tissue factor (thromboplastin).",
+      "correct": "D"
+    },
+    {
+      "number": 200,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor IV is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin"
+        },
+        {
+          "letter": "B",
+          "text": "Calcium"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin K"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinogen"
+        }
+      ],
+      "answer": "B. Calcium",
+      "explanation": "Factor IV is calcium ions.",
+      "correct": "B"
+    },
+    {
+      "number": 201,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor VII is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hageman factor"
+        },
+        {
+          "letter": "B",
+          "text": "Christmas factor"
+        },
+        {
+          "letter": "C",
+          "text": "Proconvertin"
+        },
+        {
+          "letter": "D",
+          "text": "Proaccelerin"
+        }
+      ],
+      "answer": "C. Proconvertin",
+      "explanation": "Factor VII is proconvertin.",
+      "correct": "C"
+    },
+    {
+      "number": 202,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor IX is also called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Christmas factor"
+        },
+        {
+          "letter": "B",
+          "text": "Antihaemophilic factor"
+        },
+        {
+          "letter": "C",
+          "text": "Stuart–Prower factor"
+        },
+        {
+          "letter": "D",
+          "text": "Hageman factor"
+        }
+      ],
+      "answer": "A. Christmas factor",
+      "explanation": "Factor IX is the Christmas factor (haemophilia B).",
+      "correct": "A"
+    },
+    {
+      "number": 203,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor X is also called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proconvertin"
+        },
+        {
+          "letter": "B",
+          "text": "Hageman factor"
+        },
+        {
+          "letter": "C",
+          "text": "Stuart–Prower factor"
+        },
+        {
+          "letter": "D",
+          "text": "Christmas factor"
+        }
+      ],
+      "answer": "C. Stuart–Prower factor",
+      "explanation": "Factor X is the Stuart–Prower factor.",
+      "correct": "C"
+    },
+    {
+      "number": 204,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor XII is also called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proaccelerin"
+        },
+        {
+          "letter": "B",
+          "text": "Stuart–Prower factor"
+        },
+        {
+          "letter": "C",
+          "text": "Christmas factor"
+        },
+        {
+          "letter": "D",
+          "text": "Hageman factor"
+        }
+      ],
+      "answer": "D. Hageman factor",
+      "explanation": "Factor XII is the Hageman factor.",
+      "correct": "D"
+    },
+    {
+      "number": 205,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor VIII is also called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Antihaemophilic factor"
+        },
+        {
+          "letter": "B",
+          "text": "Hageman factor"
+        },
+        {
+          "letter": "C",
+          "text": "Proconvertin"
+        },
+        {
+          "letter": "D",
+          "text": "Christmas factor"
+        }
+      ],
+      "answer": "A. Antihaemophilic factor",
+      "explanation": "Factor VIII is the antihaemophilic factor (haemophilia A).",
+      "correct": "A"
+    },
+    {
+      "number": 206,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Factor XIII:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Converts fibrinogen"
+        },
+        {
+          "letter": "B",
+          "text": "Activates factor X"
+        },
+        {
+          "letter": "C",
+          "text": "Stabilises the fibrin clot"
+        },
+        {
+          "letter": "D",
+          "text": "Dissolves fibrin"
+        }
+      ],
+      "answer": "C. Stabilises the fibrin clot",
+      "explanation": "Factor XIII stabilises (cross-links) the fibrin clot.",
+      "correct": "C"
+    },
+    {
+      "number": 207,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "There is no clotting factor numbered:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IX"
+        },
+        {
+          "letter": "B",
+          "text": "VII"
+        },
+        {
+          "letter": "C",
+          "text": "V"
+        },
+        {
+          "letter": "D",
+          "text": "VI"
+        }
+      ],
+      "answer": "D. VI",
+      "explanation": "The clotting factors are numbered I–XIII with no factor VI.",
+      "correct": "D"
+    },
+    {
+      "number": 208,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The extrinsic pathway begins with release of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor VIII"
+        },
+        {
+          "letter": "B",
+          "text": "Factor III (tissue factor)"
+        },
+        {
+          "letter": "C",
+          "text": "Factor XII"
+        },
+        {
+          "letter": "D",
+          "text": "Factor XIII"
+        }
+      ],
+      "answer": "B. Factor III (tissue factor)",
+      "explanation": "The extrinsic pathway starts when damaged tissue releases factor III.",
+      "correct": "B"
+    },
+    {
+      "number": 209,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The extrinsic pathway is completed in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Seconds"
+        },
+        {
+          "letter": "B",
+          "text": "Days"
+        },
+        {
+          "letter": "C",
+          "text": "Hours"
+        },
+        {
+          "letter": "D",
+          "text": "Minutes to hours"
+        }
+      ],
+      "answer": "A. Seconds",
+      "explanation": "The extrinsic pathway is rapid – seconds.",
+      "correct": "A"
+    },
+    {
+      "number": 210,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "In the extrinsic pathway, factor III plus Ca²⁺ and:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor II activates I"
+        },
+        {
+          "letter": "B",
+          "text": "Factor XII activates XI"
+        },
+        {
+          "letter": "C",
+          "text": "Factor VII activates factor X"
+        },
+        {
+          "letter": "D",
+          "text": "Factor IX activates VIII"
+        }
+      ],
+      "answer": "C. Factor VII activates factor X",
+      "explanation": "Factor III plus Ca²⁺ activates factor VII, which then activates factor X.",
+      "correct": "C"
+    },
+    {
+      "number": 211,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The intrinsic pathway is triggered by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin"
+        },
+        {
+          "letter": "B",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "C",
+          "text": "Tissue thromboplastin"
+        },
+        {
+          "letter": "D",
+          "text": "Endothelial damage / negatively charged surfaces"
+        }
+      ],
+      "answer": "D. Endothelial damage / negatively charged surfaces",
+      "explanation": "The intrinsic pathway starts with endothelial damage or contact with negatively charged surfaces such as collagen.",
+      "correct": "D"
+    },
+    {
+      "number": 212,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The correct intrinsic sequence is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IX → XI → XII"
+        },
+        {
+          "letter": "B",
+          "text": "XI → XII → IX"
+        },
+        {
+          "letter": "C",
+          "text": "XII → XI → IX"
+        },
+        {
+          "letter": "D",
+          "text": "XII → IX → XI"
+        }
+      ],
+      "answer": "C. XII → XI → IX",
+      "explanation": "Intrinsic order: XII activates XI, which activates IX.",
+      "correct": "C"
+    },
+    {
+      "number": 213,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The intrinsic complex that activates factor X includes:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor Va and II"
+        },
+        {
+          "letter": "B",
+          "text": "Factor VIIa and III"
+        },
+        {
+          "letter": "C",
+          "text": "Factor XIIa and XIII"
+        },
+        {
+          "letter": "D",
+          "text": "Factor IXa, VIIIa and Ca²⁺"
+        }
+      ],
+      "answer": "D. Factor IXa, VIIIa and Ca²⁺",
+      "explanation": "IXa with VIIIa and Ca²⁺ forms the complex that activates factor X.",
+      "correct": "D"
+    },
+    {
+      "number": 214,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Both intrinsic and extrinsic pathways converge at:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor I"
+        },
+        {
+          "letter": "B",
+          "text": "Factor X"
+        },
+        {
+          "letter": "C",
+          "text": "Factor VII"
+        },
+        {
+          "letter": "D",
+          "text": "Factor XII"
+        }
+      ],
+      "answer": "B. Factor X",
+      "explanation": "Both pathways meet at factor X, starting the common pathway.",
+      "correct": "B"
+    },
+    {
+      "number": 215,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Prothrombinase converts:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Plasminogen to plasmin"
+        },
+        {
+          "letter": "B",
+          "text": "Prothrombin to thrombin"
+        },
+        {
+          "letter": "C",
+          "text": "Fibrinogen to fibrin"
+        },
+        {
+          "letter": "D",
+          "text": "Factor X to IX"
+        }
+      ],
+      "answer": "B. Prothrombin to thrombin",
+      "explanation": "Prothrombinase converts prothrombin (II) into thrombin.",
+      "correct": "B"
+    },
+    {
+      "number": 216,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Thrombin converts:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrinogen to fibrin"
+        },
+        {
+          "letter": "B",
+          "text": "Factor XIII to XII"
+        },
+        {
+          "letter": "C",
+          "text": "Prothrombin to thrombin"
+        },
+        {
+          "letter": "D",
+          "text": "Plasminogen to plasmin"
+        }
+      ],
+      "answer": "A. Fibrinogen to fibrin",
+      "explanation": "Thrombin converts soluble fibrinogen (I) into insoluble fibrin.",
+      "correct": "A"
+    },
+    {
+      "number": 217,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Thrombin normally exists as inactive prothrombin so that:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrinolysis is faster"
+        },
+        {
+          "letter": "B",
+          "text": "Calcium is conserved"
+        },
+        {
+          "letter": "C",
+          "text": "It can be stored in platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Clots do not form spontaneously"
+        }
+      ],
+      "answer": "D. Clots do not form spontaneously",
+      "explanation": "If thrombin were always active, clots would form spontaneously, which is incompatible with life.",
+      "correct": "D"
+    },
+    {
+      "number": 218,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which factors are synthesised in the liver?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "XII and XIII only"
+        },
+        {
+          "letter": "B",
+          "text": "III, IV, VI"
+        },
+        {
+          "letter": "C",
+          "text": "VIII only"
+        },
+        {
+          "letter": "D",
+          "text": "I, II, V, VII, IX, X, XI"
+        }
+      ],
+      "answer": "D. I, II, V, VII, IX, X, XI",
+      "explanation": "The liver synthesises factors I, II, V, VII, IX, X and XI.",
+      "correct": "D"
+    },
+    {
+      "number": 219,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which element is essential for clotting factor activation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Potassium"
+        },
+        {
+          "letter": "B",
+          "text": "Magnesium"
+        },
+        {
+          "letter": "C",
+          "text": "Calcium ions"
+        },
+        {
+          "letter": "D",
+          "text": "Sodium"
+        }
+      ],
+      "answer": "C. Calcium ions",
+      "explanation": "Calcium ions are required for activation of many clotting factors.",
+      "correct": "C"
+    },
+    {
+      "number": 220,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Platelets contribute which substance needed in coagulation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phospholipids"
+        },
+        {
+          "letter": "B",
+          "text": "Heparin"
+        },
+        {
+          "letter": "C",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "D",
+          "text": "Albumin"
+        }
+      ],
+      "answer": "A. Phospholipids",
+      "explanation": "Platelet phospholipids provide the surface for clotting reactions.",
+      "correct": "A"
+    },
+    {
+      "number": 221,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Primary haemostasis is the formation of:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A weak platelet plug"
+        },
+        {
+          "letter": "B",
+          "text": "A stable clot"
+        },
+        {
+          "letter": "C",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "D",
+          "text": "A fibrin clot"
+        }
+      ],
+      "answer": "A. A weak platelet plug",
+      "explanation": "Primary haemostasis forms the weak platelet plug.",
+      "correct": "A"
+    },
+    {
+      "number": 222,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Secondary haemostasis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrinolysis"
+        },
+        {
+          "letter": "B",
+          "text": "Vasoconstriction"
+        },
+        {
+          "letter": "C",
+          "text": "Platelet adhesion"
+        },
+        {
+          "letter": "D",
+          "text": "Stabilisation of the platelet plug by a fibrin network"
+        }
+      ],
+      "answer": "D. Stabilisation of the platelet plug by a fibrin network",
+      "explanation": "Secondary haemostasis stabilises the plug with a fibrin network.",
+      "correct": "D"
+    },
+    {
+      "number": 223,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Primary haemostasis phases are:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Plasmin, thrombin, fibrin"
+        },
+        {
+          "letter": "B",
+          "text": "Vasoconstriction, adhesion, activation, aggregation"
+        },
+        {
+          "letter": "C",
+          "text": "Intrinsic, extrinsic, common"
+        },
+        {
+          "letter": "D",
+          "text": "Adhesion, activation, fibrin, lysis"
+        }
+      ],
+      "answer": "B. Vasoconstriction, adhesion, activation, aggregation",
+      "explanation": "Primary haemostasis involves vasoconstriction, platelet adhesion, activation and aggregation.",
+      "correct": "B"
+    },
+    {
+      "number": 224,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "A deficiency of intrinsic pathway factors typically causes:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukocytosis"
+        },
+        {
+          "letter": "B",
+          "text": "Thrombosis"
+        },
+        {
+          "letter": "C",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "D",
+          "text": "A bleeding disorder"
+        }
+      ],
+      "answer": "D. A bleeding disorder",
+      "explanation": "Missing intrinsic factors (VIII, IX) cause bleeding disorders such as haemophilia.",
+      "correct": "D"
+    },
+    {
+      "number": 225,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Fibrinolysis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Formation of a clot"
+        },
+        {
+          "letter": "B",
+          "text": "The gradual breakdown of a clot"
+        },
+        {
+          "letter": "C",
+          "text": "Platelet aggregation"
+        },
+        {
+          "letter": "D",
+          "text": "Vasoconstriction"
+        }
+      ],
+      "answer": "B. The gradual breakdown of a clot",
+      "explanation": "Fibrinolysis is the gradual breakdown of a clot as the vessel heals.",
+      "correct": "B"
+    },
+    {
+      "number": 226,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The enzyme that digests fibrin is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin"
+        },
+        {
+          "letter": "B",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "C",
+          "text": "Thrombin"
+        },
+        {
+          "letter": "D",
+          "text": "Plasminogen"
+        }
+      ],
+      "answer": "B. Plasmin",
+      "explanation": "Plasmin digests fibrin in the clot.",
+      "correct": "B"
+    },
+    {
+      "number": 227,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Plasmin is formed from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrinogen"
+        },
+        {
+          "letter": "B",
+          "text": "Antithrombin"
+        },
+        {
+          "letter": "C",
+          "text": "Plasminogen"
+        },
+        {
+          "letter": "D",
+          "text": "Prothrombin"
+        }
+      ],
+      "answer": "C. Plasminogen",
+      "explanation": "Plasminogen is the inactive precursor of plasmin.",
+      "correct": "C"
+    },
+    {
+      "number": 228,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Plasminogen activators include:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tPA and uPA"
+        },
+        {
+          "letter": "B",
+          "text": "Heparin and warfarin"
+        },
+        {
+          "letter": "C",
+          "text": "PAI-1 and TAFI"
+        },
+        {
+          "letter": "D",
+          "text": "Protein C and S"
+        }
+      ],
+      "answer": "A. tPA and uPA",
+      "explanation": "tPA and uPA activate plasminogen to plasmin.",
+      "correct": "A"
+    },
+    {
+      "number": 229,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which inhibits plasminogen activators?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "PAI-1"
+        },
+        {
+          "letter": "B",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "C",
+          "text": "tPA"
+        },
+        {
+          "letter": "D",
+          "text": "uPA"
+        }
+      ],
+      "answer": "A. PAI-1",
+      "explanation": "PAI-1 inhibits plasminogen activators.",
+      "correct": "A"
+    },
+    {
+      "number": 230,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Plasmin activity is inhibited by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tPA"
+        },
+        {
+          "letter": "B",
+          "text": "α2-antiplasmin"
+        },
+        {
+          "letter": "C",
+          "text": "uPA"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombin"
+        }
+      ],
+      "answer": "B. α2-antiplasmin",
+      "explanation": "α2-antiplasmin inhibits plasmin.",
+      "correct": "B"
+    },
+    {
+      "number": 231,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Primary fibrinolysis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The normal breakdown of clots"
+        },
+        {
+          "letter": "B",
+          "text": "Platelet plug formation"
+        },
+        {
+          "letter": "C",
+          "text": "Breakdown due to disease or drugs"
+        },
+        {
+          "letter": "D",
+          "text": "Clot formation"
+        }
+      ],
+      "answer": "A. The normal breakdown of clots",
+      "explanation": "Primary fibrinolysis is the normal clot breakdown.",
+      "correct": "A"
+    },
+    {
+      "number": 232,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Secondary fibrinolysis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Normal clot breakdown"
+        },
+        {
+          "letter": "B",
+          "text": "Clot contraction"
+        },
+        {
+          "letter": "C",
+          "text": "Clot formation"
+        },
+        {
+          "letter": "D",
+          "text": "Breakdown of clots due to a disorder or medicine; may cause severe bleeding"
+        }
+      ],
+      "answer": "D. Breakdown of clots due to a disorder or medicine; may cause severe bleeding",
+      "explanation": "Secondary fibrinolysis is breakdown due to a disorder or drug; it can cause severe bleeding.",
+      "correct": "D"
+    },
+    {
+      "number": 233,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Clot contraction begins:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "After one week"
+        },
+        {
+          "letter": "B",
+          "text": "After 24 hours"
+        },
+        {
+          "letter": "C",
+          "text": "Before clotting begins"
+        },
+        {
+          "letter": "D",
+          "text": "A few minutes after clot formation"
+        }
+      ],
+      "answer": "D. A few minutes after clot formation",
+      "explanation": "Clot contraction begins a few minutes after the clot forms.",
+      "correct": "D"
+    },
+    {
+      "number": 234,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Fibrinolysis is important because it:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Restores normal blood flow as the vessel heals"
+        },
+        {
+          "letter": "B",
+          "text": "Stops all bleeding"
+        },
+        {
+          "letter": "C",
+          "text": "Produces platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Forms clots"
+        }
+      ],
+      "answer": "A. Restores normal blood flow as the vessel heals",
+      "explanation": "Fibrinolysis removes the clot so normal blood flow is restored and unwanted clots are prevented.",
+      "correct": "A"
+    },
+    {
+      "number": 235,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which is a PHYSICAL anticoagulant mechanism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Warfarin"
+        },
+        {
+          "letter": "B",
+          "text": "Smooth endothelium and rapid blood flow"
+        },
+        {
+          "letter": "C",
+          "text": "Heparin"
+        },
+        {
+          "letter": "D",
+          "text": "Antithrombin"
+        }
+      ],
+      "answer": "B. Smooth endothelium and rapid blood flow",
+      "explanation": "Smooth endothelium and rapid flow physically discourage clotting.",
+      "correct": "B"
+    },
+    {
+      "number": 236,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which is a naturally occurring anticoagulant?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thromboplastin"
+        },
+        {
+          "letter": "B",
+          "text": "Vitamin K"
+        },
+        {
+          "letter": "C",
+          "text": "Antithrombin III"
+        },
+        {
+          "letter": "D",
+          "text": "Warfarin"
+        }
+      ],
+      "answer": "C. Antithrombin III",
+      "explanation": "Antithrombin III is a natural anticoagulant; warfarin is a drug.",
+      "correct": "C"
+    },
+    {
+      "number": 237,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Heparin is released by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets"
+        },
+        {
+          "letter": "B",
+          "text": "Basophils"
+        },
+        {
+          "letter": "C",
+          "text": "Lymphocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Neutrophils"
+        }
+      ],
+      "answer": "B. Basophils",
+      "explanation": "Basophils release heparin.",
+      "correct": "B"
+    },
+    {
+      "number": 238,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "TFPI inhibits:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Plasmin"
+        },
+        {
+          "letter": "B",
+          "text": "Factor XII"
+        },
+        {
+          "letter": "C",
+          "text": "Factor VII activation in the extrinsic pathway"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombin only"
+        }
+      ],
+      "answer": "C. Factor VII activation in the extrinsic pathway",
+      "explanation": "TFPI blocks activation of factor VII in the extrinsic pathway.",
+      "correct": "C"
+    },
+    {
+      "number": 239,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Antithrombin inactivates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor VII only"
+        },
+        {
+          "letter": "B",
+          "text": "Factor X and opposes thrombin formation"
+        },
+        {
+          "letter": "C",
+          "text": "Fibrinogen"
+        },
+        {
+          "letter": "D",
+          "text": "Plasmin"
+        }
+      ],
+      "answer": "B. Factor X and opposes thrombin formation",
+      "explanation": "Antithrombin inactivates factor X and opposes thrombin formation.",
+      "correct": "B"
+    },
+    {
+      "number": 240,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "The protein C system inactivates:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets"
+        },
+        {
+          "letter": "B",
+          "text": "Extrinsic factor III"
+        },
+        {
+          "letter": "C",
+          "text": "Plasminogen"
+        },
+        {
+          "letter": "D",
+          "text": "Intrinsic pathway clotting factors"
+        }
+      ],
+      "answer": "D. Intrinsic pathway clotting factors",
+      "explanation": "The protein C system inactivates intrinsic-pathway factors.",
+      "correct": "D"
+    },
+    {
+      "number": 241,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Which is NOT a naturally occurring anticoagulant?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Antithrombin III"
+        },
+        {
+          "letter": "B",
+          "text": "Warfarin"
+        },
+        {
+          "letter": "C",
+          "text": "Heparin"
+        },
+        {
+          "letter": "D",
+          "text": "TFPI"
+        }
+      ],
+      "answer": "B. Warfarin",
+      "explanation": "Warfarin is a pharmaceutical drug, not a natural anticoagulant.",
+      "correct": "B"
+    },
+    {
+      "number": 242,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Defective haemostasis can result from:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low platelet numbers or defective platelets"
+        },
+        {
+          "letter": "B",
+          "text": "High vitamin K"
+        },
+        {
+          "letter": "C",
+          "text": "Excess platelets"
+        },
+        {
+          "letter": "D",
+          "text": "Overactive factors"
+        }
+      ],
+      "answer": "A. Low platelet numbers or defective platelets",
+      "explanation": "Defective haemostasis arises from too few or faulty platelets or deficient clotting factors.",
+      "correct": "A"
+    },
+    {
+      "number": 243,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Thrombosis is:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low platelet count"
+        },
+        {
+          "letter": "B",
+          "text": "Bleeding disorder"
+        },
+        {
+          "letter": "C",
+          "text": "Breakdown of a clot"
+        },
+        {
+          "letter": "D",
+          "text": "Formation of a blood clot inside a vessel"
+        }
+      ],
+      "answer": "D. Formation of a blood clot inside a vessel",
+      "explanation": "Thrombosis is a clot forming inside a vessel and obstructing flow.",
+      "correct": "D"
+    },
+    {
+      "number": 244,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Possible causes of thrombosis include:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low platelets"
+        },
+        {
+          "letter": "B",
+          "text": "Vitamin K excess only"
+        },
+        {
+          "letter": "C",
+          "text": "Hypercoagulability, endothelial injury, disturbed flow"
+        },
+        {
+          "letter": "D",
+          "text": "Factor VIII deficiency"
+        }
+      ],
+      "answer": "C. Hypercoagulability, endothelial injury, disturbed flow",
+      "explanation": "Thrombosis results from hypercoagulability, endothelial injury and disturbed blood flow.",
+      "correct": "C"
+    },
+    {
+      "number": 245,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Hypercoagulable states are called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cytopenia"
+        },
+        {
+          "letter": "B",
+          "text": "Aplasia"
+        },
+        {
+          "letter": "C",
+          "text": "Coagulopathies"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombophilia"
+        }
+      ],
+      "answer": "D. Thrombophilia",
+      "explanation": "Hypercoagulable (excess clotting) states are thrombophilia.",
+      "correct": "D"
+    },
+    {
+      "number": 246,
+      "section": "Haemostasis, Coagulation & Fibrinolysis",
+      "question": "Bleeding disorders (deficient clotting) are called:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Coagulopathies"
+        },
+        {
+          "letter": "B",
+          "text": "Polycythaemia"
+        },
+        {
+          "letter": "C",
+          "text": "Thrombophilia"
+        },
+        {
+          "letter": "D",
+          "text": "Leukocytosis"
+        }
+      ],
+      "answer": "A. Coagulopathies",
+      "explanation": "Bleeding (deficient clotting) disorders are coagulopathies.",
+      "correct": "A"
+    },
+    {
+      "number": 247,
+      "section": "Plasma Proteins",
+      "question": "The three major plasma protein types are:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Globulins, plasmin, heparin"
+        },
+        {
+          "letter": "B",
+          "text": "Albumin, globulins, fibrinogen"
+        },
+        {
+          "letter": "C",
+          "text": "Albumin, haemoglobin, fibrin"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinogen, thrombin, plasmin"
+        }
+      ],
+      "answer": "B. Albumin, globulins, fibrinogen",
+      "explanation": "The three major plasma protein groups are albumin, globulins and fibrinogen.",
+      "correct": "B"
+    },
+    {
+      "number": 248,
+      "section": "Plasma Proteins",
+      "question": "Albumin is produced in the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bone marrow"
+        },
+        {
+          "letter": "B",
+          "text": "Spleen"
+        },
+        {
+          "letter": "C",
+          "text": "Liver"
+        },
+        {
+          "letter": "D",
+          "text": "Kidney"
+        }
+      ],
+      "answer": "C. Liver",
+      "explanation": "Albumin is made in the liver.",
+      "correct": "C"
+    },
+    {
+      "number": 249,
+      "section": "Plasma Proteins",
+      "question": "Which is a function of albumin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Maintaining osmotic pressure"
+        },
+        {
+          "letter": "B",
+          "text": "Antibody production"
+        },
+        {
+          "letter": "C",
+          "text": "Clot formation"
+        },
+        {
+          "letter": "D",
+          "text": "Oxygen transport"
+        }
+      ],
+      "answer": "A. Maintaining osmotic pressure",
+      "explanation": "Albumin is the main contributor to plasma osmotic pressure.",
+      "correct": "A"
+    },
+    {
+      "number": 250,
+      "section": "Plasma Proteins",
+      "question": "Albumin also:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Produces antibodies"
+        },
+        {
+          "letter": "B",
+          "text": "Forms fibrin"
+        },
+        {
+          "letter": "C",
+          "text": "Activates plasmin"
+        },
+        {
+          "letter": "D",
+          "text": "Transports lipids and buffers pH"
+        }
+      ],
+      "answer": "D. Transports lipids and buffers pH",
+      "explanation": "Albumin also carries lipids and buffers pH.",
+      "correct": "D"
+    },
+    {
+      "number": 251,
+      "section": "Plasma Proteins",
+      "question": "γ-globulins are produced by:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Platelets"
+        },
+        {
+          "letter": "B",
+          "text": "Plasma cells"
+        },
+        {
+          "letter": "C",
+          "text": "Hepatocytes"
+        },
+        {
+          "letter": "D",
+          "text": "Neutrophils"
+        }
+      ],
+      "answer": "B. Plasma cells",
+      "explanation": "γ-globulins (antibodies) come from plasma cells.",
+      "correct": "B"
+    },
+    {
+      "number": 252,
+      "section": "Plasma Proteins",
+      "question": "γ-globulins function in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Clotting"
+        },
+        {
+          "letter": "B",
+          "text": "Copper transport"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin A transport"
+        },
+        {
+          "letter": "D",
+          "text": "Immune responses"
+        }
+      ],
+      "answer": "D. Immune responses",
+      "explanation": "γ-globulins are antibodies and drive immune responses.",
+      "correct": "D"
+    },
+    {
+      "number": 253,
+      "section": "Plasma Proteins",
+      "question": "α and β globulins are produced in the:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lymph nodes"
+        },
+        {
+          "letter": "B",
+          "text": "Liver"
+        },
+        {
+          "letter": "C",
+          "text": "Bone marrow"
+        },
+        {
+          "letter": "D",
+          "text": "Plasma cells"
+        }
+      ],
+      "answer": "B. Liver",
+      "explanation": "α and β globulins are made in the liver.",
+      "correct": "B"
+    },
+    {
+      "number": 254,
+      "section": "Plasma Proteins",
+      "question": "Ceruloplasmin transports:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Iron"
+        },
+        {
+          "letter": "B",
+          "text": "Vitamin A"
+        },
+        {
+          "letter": "C",
+          "text": "Copper"
+        },
+        {
+          "letter": "D",
+          "text": "Lipids"
+        }
+      ],
+      "answer": "C. Copper",
+      "explanation": "Ceruloplasmin carries copper.",
+      "correct": "C"
+    },
+    {
+      "number": 255,
+      "section": "Plasma Proteins",
+      "question": "Retinol-binding protein transports:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Copper"
+        },
+        {
+          "letter": "B",
+          "text": "Iron"
+        },
+        {
+          "letter": "C",
+          "text": "Vitamin K"
+        },
+        {
+          "letter": "D",
+          "text": "Vitamin A"
+        }
+      ],
+      "answer": "D. Vitamin A",
+      "explanation": "Retinol-binding protein carries vitamin A.",
+      "correct": "D"
+    },
+    {
+      "number": 256,
+      "section": "Plasma Proteins",
+      "question": "Fibrinogen is produced in the liver and functions in:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oxygen transport"
+        },
+        {
+          "letter": "B",
+          "text": "Immunity"
+        },
+        {
+          "letter": "C",
+          "text": "Osmotic pressure only"
+        },
+        {
+          "letter": "D",
+          "text": "Blood clotting"
+        }
+      ],
+      "answer": "D. Blood clotting",
+      "explanation": "Fibrinogen is made in the liver and is converted to fibrin during clotting.",
+      "correct": "D"
+    },
+    {
+      "number": 257,
+      "section": "Plasma Proteins",
+      "question": "Which plasma protein is most responsible for osmotic pressure?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Albumin"
+        },
+        {
+          "letter": "B",
+          "text": "Prothrombin"
+        },
+        {
+          "letter": "C",
+          "text": "γ-globulin"
+        },
+        {
+          "letter": "D",
+          "text": "Fibrinogen"
+        }
+      ],
+      "answer": "A. Albumin",
+      "explanation": "Albumin is the most abundant plasma protein and the main osmotic-pressure protein.",
+      "correct": "A"
+    },
+    {
+      "number": 258,
+      "section": "Plasma Proteins",
+      "question": "Regulatory plasma proteins include:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Albumin only"
+        },
+        {
+          "letter": "B",
+          "text": "Hormones and enzymes"
+        },
+        {
+          "letter": "C",
+          "text": "Fibrinogen only"
+        },
+        {
+          "letter": "D",
+          "text": "Antibodies only"
+        }
+      ],
+      "answer": "B. Hormones and enzymes",
+      "explanation": "Hormones and enzymes in plasma regulate body functions.",
+      "correct": "B"
+    }
+  ],
+  "stats": {
+    "totalQuestions": 258,
+    "chapters": 10
+  }
+}
